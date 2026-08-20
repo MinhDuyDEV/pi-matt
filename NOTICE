@@ -1,0 +1,14 @@
+pi-matt-harness
+Copyright (c) 2026 pi-matt contributors
+
+This package is an unofficial community adapter for mattpocock/skills. It is
+not affiliated with or endorsed by Matt Pocock unless explicitly stated.
+
+The generated skills distributed by this package are substantial copies of
+mattpocock/skills, copyright Matt Pocock, licensed under the MIT License.
+The exact upstream repository, commit, promoted inventory, and hashes are
+recorded in matt-core.lock.json. The preserved upstream license is shipped at
+licenses/mattpocock-skills-LICENSE.
+
+Optional packages recorded in capabilities.lock.json are provenance metadata
+only. Phase 1 does not vendor, install, or enable their source or runtime code.

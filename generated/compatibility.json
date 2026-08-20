@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "885e2ca4d842d139e9aef4e48d366c63cb1b8013",
+  "claim": "Phase 1 verifies reproducible packaging only; runtime compatibility is not yet claimed.",
+  "adaptersApplied": [],
+  "skills": [
+    {
+      "name": "ask-matt",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "clear",
+          "code-review",
+          "codebase-design",
+          "compact",
+          "diagnosing-bugs",
+          "domain-modeling",
+          "grill-me",
+          "grill-with-docs",
+          "grilling",
+          "handoff",
+          "implement",
+          "improve-codebase-architecture",
+          "prototype",
+          "research",
+          "resolving-merge-conflicts",
+          "setup-matt-pocock-skills",
+          "tdd",
+          "teach",
+          "to-questionnaire",
+          "to-spec",
+          "to-tickets",
+          "triage",
+          "wait-what",
+          "wayfinder",
+          "wizard",
+          "writing-for-agents"
+        ],
+        "delegation": {
+          "subagent": true,
+          "background": true,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": true,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "diagnosing-bugs",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": true,
+          "tracker": false,
+          "browser": true,
+          "fileWrite": false,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "grill-with-docs",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": true,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "triage",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": true,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills",
+          "triage"
+        ],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "codebase-design",
+          "tmp"
+        ],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": true,
+          "fileWrite": true,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "setup-matt-pocock-skills",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": true,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "tdd",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "to-spec",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills"
+        ],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "to-tickets",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills"
+        ],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": true,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "wayfinder",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": true,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills"
+        ],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": true,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "implement",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "prototype",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "research",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": true,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": true,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "domain-modeling",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "codebase-design",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "code-review",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills"
+        ],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "resolving-merge-conflicts",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "wizard",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": true,
+          "tracker": true,
+          "browser": true,
+          "fileWrite": false,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "grill-me",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "grilling",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "handoff",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": true,
+          "network": true
+        }
+      }
+    },
+    {
+      "name": "teach",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": true,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "to-questionnaire",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "wait-what",
+      "invocation": "user",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    },
+    {
+      "name": "writing-for-agents",
+      "invocation": "model",
+      "generation": "byte-identical-copy",
+      "runtimeStatus": "unverified",
+      "signals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      }
+    }
+  ]
+}

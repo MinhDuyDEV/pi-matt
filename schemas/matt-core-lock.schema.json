@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pi-matt-harness:schema:matt-core-lock:v1",
+  "title": "Pi-Matt promoted core provenance lock",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "repository",
+    "requestedRef",
+    "resolvedCommit",
+    "sourceCommitDate",
+    "upstreamVersion",
+    "piBaseline",
+    "promotedManifestPath",
+    "promotedManifestHash",
+    "invocationPolicyPath",
+    "invocationPolicyHash",
+    "upstreamLicensePath",
+    "upstreamLicenseHash",
+    "generation",
+    "inventory",
+    "skills"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "repository": { "type": "string", "format": "uri" },
+    "requestedRef": { "type": "string" },
+    "resolvedCommit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "sourceCommitDate": { "type": "string", "format": "date-time" },
+    "upstreamVersion": { "type": "string" },
+    "piBaseline": { "type": "string" },
+    "promotedManifestPath": { "const": ".claude-plugin/plugin.json" },
+    "promotedManifestHash": { "$ref": "#/$defs/hash" },
+    "invocationPolicyPath": { "const": ".agents/invocation.md" },
+    "invocationPolicyHash": { "$ref": "#/$defs/hash" },
+    "upstreamLicensePath": { "const": "LICENSE" },
+    "upstreamLicenseHash": { "$ref": "#/$defs/hash" },
+    "generation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tool", "version", "formatVersion", "adapters"],
+      "properties": {
+        "tool": { "const": "pi-matt-harness" },
+        "version": { "type": "string" },
+        "formatVersion": { "const": 1 },
+        "adapters": { "type": "array", "maxItems": 0 }
+      }
+    },
+    "inventory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["promotedCount", "userInvoked", "modelInvoked", "promotedFileCount", "promotedBytes"],
+      "properties": {
+        "promotedCount": { "const": 25 },
+        "userInvoked": { "const": 14 },
+        "modelInvoked": { "const": 11 },
+        "promotedFileCount": { "type": "integer", "minimum": 25 },
+        "promotedBytes": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "minItems": 25,
+      "maxItems": 25,
+      "items": { "$ref": "#/$defs/skill" }
+    }
+  },
+  "$defs": {
+    "hash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "mode", "hash"],
+      "properties": {
+        "path": { "type": "string" },
+        "bytes": { "type": "integer", "minimum": 0 },
+        "mode": { "type": "string", "pattern": "^[0-7]{4}$" },
+        "hash": { "$ref": "#/$defs/hash" }
+      }
+    },
+    "compatibilitySignals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "callsSkillTool",
+        "callsSkillToolTwice",
+        "bareSlashReferences",
+        "delegation",
+        "sideEffects"
+      ],
+      "properties": {
+        "callsSkillTool": { "type": "boolean" },
+        "callsSkillToolTwice": { "type": "boolean" },
+        "bareSlashReferences": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" }
+        },
+        "delegation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["subagent", "background", "worktree"],
+          "properties": {
+            "subagent": { "type": "boolean" },
+            "background": { "type": "boolean" },
+            "worktree": { "type": "boolean" }
+          }
+        },
+        "sideEffects": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "gitCommit",
+            "gitPush",
+            "secrets",
+            "tracker",
+            "browser",
+            "fileWrite",
+            "network"
+          ],
+          "properties": {
+            "gitCommit": { "type": "boolean" },
+            "gitPush": { "type": "boolean" },
+            "secrets": { "type": "boolean" },
+            "tracker": { "type": "boolean" },
+            "browser": { "type": "boolean" },
+            "fileWrite": { "type": "boolean" },
+            "network": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "skill": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "manifestIndex",
+        "name",
+        "description",
+        "invocation",
+        "directoryName",
+        "directoryNameMatches",
+        "upstreamPath",
+        "generatedPath",
+        "sidecarPath",
+        "sidecarPolicy",
+        "upstreamHash",
+        "generatedHash",
+        "adapterIds",
+        "compatibilitySignals",
+        "upstreamFiles",
+        "generatedFiles"
+      ],
+      "properties": {
+        "manifestIndex": { "type": "integer", "minimum": 0, "maximum": 24 },
+        "name": { "type": "string", "pattern": "^[a-z0-9-]{1,64}$" },
+        "description": { "type": "string", "minLength": 1, "maxLength": 1024 },
+        "argumentHint": { "type": "string", "minLength": 1, "maxLength": 1024 },
+        "invocation": { "enum": ["user", "model"] },
+        "directoryName": { "type": "string" },
+        "directoryNameMatches": { "const": true },
+        "upstreamPath": { "type": "string", "pattern": "^skills/" },
+        "generatedPath": { "type": "string", "pattern": "^generated/skills/.+/SKILL\\.md$" },
+        "sidecarPath": { "type": ["string", "null"] },
+        "sidecarPolicy": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["allowImplicitInvocation"],
+          "properties": {
+            "allowImplicitInvocation": { "type": ["boolean", "null"] }
+          }
+        },
+        "upstreamHash": { "$ref": "#/$defs/hash" },
+        "generatedHash": { "$ref": "#/$defs/hash" },
+        "adapterIds": { "type": "array", "maxItems": 0 },
+        "compatibilitySignals": { "$ref": "#/$defs/compatibilitySignals" },
+        "upstreamFiles": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/file" } },
+        "generatedFiles": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/file" } }
+      }
+    }
+  }
+}

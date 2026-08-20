@@ -1,0 +1,2549 @@
+{
+  "schemaVersion": 1,
+  "auditedAt": "2026-08-20T00:00:00.000Z",
+  "piBaseline": "0.84.2",
+  "defaultProfile": "minimal",
+  "optionalPackagesEnabledByDefault": false,
+  "packages": [
+    {
+      "id": "askUser",
+      "capability": "structured-questionnaire",
+      "classification": "recommended-companion",
+      "phase1State": "disabled",
+      "futurePolicy": "auto-parent-only-when-compatible",
+      "npm": {
+        "name": "@mrclrchtr/supi-ask-user",
+        "version": "5.0.0",
+        "spec": "@mrclrchtr/supi-ask-user@5.0.0",
+        "integrity": "sha512-uBlvlXTvSrdvTvvdbpapwVwA4I3DMcIaHSGe18mtd4KdWAhd36yY1UwGvAbFXcS2NvJ18VIkaJpi112CSoabJQ==",
+        "shasum": "cabb06df40ab95be1a67b4f3b32c83bc257ea38a",
+        "tarball": "https://registry.npmjs.org/@mrclrchtr/supi-ask-user/-/supi-ask-user-5.0.0.tgz",
+        "registryGitHead": null,
+        "attestationsUrl": "https://registry.npmjs.org/-/npm/v1/attestations/@mrclrchtr%2fsupi-ask-user@5.0.0",
+        "packed": {
+          "filename": "mrclrchtr-supi-ask-user-5.0.0.tgz",
+          "tarballBytes": 55317,
+          "unpackedBytes": 216079,
+          "fileCount": 54,
+          "files": [
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/package.json",
+              "bytes": 1928,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/README.md",
+              "bytes": 3931,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/api.ts",
+              "bytes": 2186,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/config.ts",
+              "bytes": 350,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/config/config.ts",
+              "bytes": 6769,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/config/prompt-surface.ts",
+              "bytes": 12839,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/context.ts",
+              "bytes": 361,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/context/context-provider-registry.ts",
+              "bytes": 1264,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/context/context-tag.ts",
+              "bytes": 998,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/debug-registry.ts",
+              "bytes": 10084,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/debug-timing.ts",
+              "bytes": 3809,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/evidence-badge.ts",
+              "bytes": 1708,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/footer-registry.ts",
+              "bytes": 2048,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/index.ts",
+              "bytes": 1849,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/llm.ts",
+              "bytes": 6236,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/model-selection.ts",
+              "bytes": 4748,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/path-utils.ts",
+              "bytes": 1374,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/path.ts",
+              "bytes": 152,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/project-roots.ts",
+              "bytes": 5169,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/project.ts",
+              "bytes": 371,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/prompt-surface.ts",
+              "bytes": 246,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/registry-utils.ts",
+              "bytes": 2974,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/report.ts",
+              "bytes": 3868,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/session-utils.ts",
+              "bytes": 2381,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/session.ts",
+              "bytes": 307,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/settings.ts",
+              "bytes": 924,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/settings/settings-registry.ts",
+              "bytes": 3259,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/settings/settings-schema.ts",
+              "bytes": 15653,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/spinner-frames.ts",
+              "bytes": 364,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/status-spinner.ts",
+              "bytes": 1941,
+              "mode": 420
+            },
+            {
+              "path": "node_modules/@mrclrchtr/supi-core/src/terminal.ts",
+              "bytes": 1960,
+              "mode": 420
+            },
+            {
+              "path": "package.json",
+              "bytes": 1564,
+              "mode": 420
+            },
+            {
+              "path": "README.md",
+              "bytes": 9418,
+              "mode": 420
+            },
+            {
+              "path": "src/api.ts",
+              "bytes": 586,
+              "mode": 420
+            },
+            {
+              "path": "src/ask-user.ts",
+              "bytes": 7424,
+              "mode": 420
+            },
+            {
+              "path": "src/extension.ts",
+              "bytes": 41,
+              "mode": 420
+            },
+            {
+              "path": "src/normalize.ts",
+              "bytes": 8798,
+              "mode": 420
+            },
+            {
+              "path": "src/render/result.ts",
+              "bytes": 4801,
+              "mode": 420
+            },
+            {
+              "path": "src/render/transcript.ts",
+              "bytes": 8013,
+              "mode": 420
+            },
+            {
+              "path": "src/schema.ts",
+              "bytes": 2644,
+              "mode": 420
+            },
+            {
+              "path": "src/session/controller.ts",
+              "bytes": 9859,
+              "mode": 420
+            },
+            {
+              "path": "src/session/lock.ts",
+              "bytes": 295,
+              "mode": 420
+            },
+            {
+              "path": "src/tool/guidance.ts",
+              "bytes": 1435,
+              "mode": 420
+            },
+            {
+              "path": "src/types.ts",
+              "bytes": 3472,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/choose-renderer.ts",
+              "bytes": 1023,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/form-component.ts",
+              "bytes": 23180,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/form-question-render.ts",
+              "bytes": 6172,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/form-render-primitives.ts",
+              "bytes": 2574,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/form-render.ts",
+              "bytes": 11275,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/form-review-render.ts",
+              "bytes": 4997,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/form-view.ts",
+              "bytes": 826,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/form-viewport.ts",
+              "bytes": 3042,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/form.ts",
+              "bytes": 1022,
+              "mode": 420
+            },
+            {
+              "path": "src/ui/types.ts",
+              "bytes": 1567,
+              "mode": 420
+            }
+          ]
+        }
+      },
+      "source": {
+        "repository": "https://github.com/mrclrchtr/supi",
+        "directory": "packages/supi-ask-user",
+        "registryRepository": "git+https://github.com/mrclrchtr/supi.git",
+        "auditedCommit": "e5636bbb41ab2385ca1fa31842e346b5b680a274",
+        "artifactCommit": "ce8af5f57304ad114319aa75c00920f029ceb8e7",
+        "artifactCommitEvidence": "npm-slsa-attestation",
+        "sourceMatchesArtifact": "differs"
+      },
+      "packageMetadata": {
+        "license": "MIT",
+        "licenseStatus": "declared-metadata-only",
+        "licenseFiles": [],
+        "engines": {},
+        "peerDependencies": {
+          "@earendil-works/pi-coding-agent": "*",
+          "@earendil-works/pi-tui": "*",
+          "typebox": "*"
+        },
+        "dependencies": {
+          "@mrclrchtr/supi-core": "5.0.0"
+        },
+        "scripts": {},
+        "bin": {},
+        "pi": {
+          "extensions": [
+            "./src/extension.ts"
+          ],
+          "image": "https://raw.githubusercontent.com/mrclrchtr/supi/main/packages/supi-ask-user/assets/social-preview.png"
+        }
+      },
+      "compatibilityMatrix": {
+        "activation": {
+          "profile": "minimal",
+          "state": "disabled"
+        },
+        "pi": [
+          {
+            "version": "0.84.2",
+            "status": "unverified"
+          }
+        ],
+        "node": [
+          {
+            "major": 22,
+            "status": "unverified"
+          },
+          {
+            "major": 24,
+            "status": "unverified"
+          }
+        ],
+        "evidence": "Package metadata and source were audited; optional-provider load and behavior are outside Phase 1."
+      },
+      "observedSurface": {
+        "tools": [
+          "ask_user"
+        ],
+        "commands": [],
+        "flags": [],
+        "configPaths": [
+          "~/.pi/agent/supi/config.json",
+          ".pi/supi/config.json (trusted project only)"
+        ],
+        "environment": [],
+        "sideEffects": [
+          "blocking parent-session questionnaire UI",
+          "session transcript result"
+        ],
+        "evidence": "static package/source audit; not enabled or behavior-smoked in Phase 1"
+      },
+      "lastVerifiedAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "taskAlternate",
+      "capability": "task-backend",
+      "classification": "reference-alternate-backend",
+      "phase1State": "disabled",
+      "futurePolicy": "disabled-mutually-exclusive-with-internal-task",
+      "npm": {
+        "name": "@heyhuynhgiabuu/pi-task",
+        "version": "0.5.0",
+        "spec": "@heyhuynhgiabuu/pi-task@0.5.0",
+        "integrity": "sha512-jNooZnbwM5Xg9zOOJMvqZP2gCk0sJ6bgVQ+eQP6la7hQRrLKnWMi9qmtmyjOX3LK0g1yaCnWPnZTU6wC2dCp+Q==",
+        "shasum": "8c50f2be55997420c9f1b681b0685a7187bd008c",
+        "tarball": "https://registry.npmjs.org/@heyhuynhgiabuu/pi-task/-/pi-task-0.5.0.tgz",
+        "registryGitHead": "ed74128ce24bc30c7a41b190ef0f0db337bea353",
+        "attestationsUrl": null,
+        "packed": {
+          "filename": "heyhuynhgiabuu-pi-task-0.5.0.tgz",
+          "tarballBytes": 9570496,
+          "unpackedBytes": 10541796,
+          "fileCount": 104,
+          "files": [
+            {
+              "path": "agents/explore.md",
+              "bytes": 2588,
+              "mode": 420
+            },
+            {
+              "path": "agents/general.md",
+              "bytes": 2022,
+              "mode": 420
+            },
+            {
+              "path": "agents/reviewer.md",
+              "bytes": 3735,
+              "mode": 420
+            },
+            {
+              "path": "agents/scout.md",
+              "bytes": 2768,
+              "mode": 420
+            },
+            {
+              "path": "CHANGELOG.md",
+              "bytes": 26682,
+              "mode": 420
+            },
+            {
+              "path": "dist/agent-tools.d.ts",
+              "bytes": 1144,
+              "mode": 420
+            },
+            {
+              "path": "dist/agent-tools.js",
+              "bytes": 2726,
+              "mode": 420
+            },
+            {
+              "path": "dist/constants.d.ts",
+              "bytes": 238,
+              "mode": 420
+            },
+            {
+              "path": "dist/constants.js",
+              "bytes": 340,
+              "mode": 420
+            },
+            {
+              "path": "dist/conversation.d.ts",
+              "bytes": 1195,
+              "mode": 420
+            },
+            {
+              "path": "dist/conversation.js",
+              "bytes": 5528,
+              "mode": 420
+            },
+            {
+              "path": "dist/fast-mode.d.ts",
+              "bytes": 1476,
+              "mode": 420
+            },
+            {
+              "path": "dist/fast-mode.js",
+              "bytes": 6576,
+              "mode": 420
+            },
+            {
+              "path": "dist/helpers.d.ts",
+              "bytes": 13902,
+              "mode": 420
+            },
+            {
+              "path": "dist/helpers.js",
+              "bytes": 32042,
+              "mode": 420
+            },
+            {
+              "path": "dist/index.d.ts",
+              "bytes": 958,
+              "mode": 420
+            },
+            {
+              "path": "dist/index.js",
+              "bytes": 61661,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/completion.d.ts",
+              "bytes": 410,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/completion.js",
+              "bytes": 5470,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/index.d.ts",
+              "bytes": 278,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/index.js",
+              "bytes": 278,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/polling.d.ts",
+              "bytes": 1450,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/polling.js",
+              "bytes": 4254,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/restore.d.ts",
+              "bytes": 287,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/restore.js",
+              "bytes": 4975,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/toolStats.d.ts",
+              "bytes": 249,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/toolStats.js",
+              "bytes": 1061,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/widget.d.ts",
+              "bytes": 1363,
+              "mode": 420
+            },
+            {
+              "path": "dist/lifecycle/widget.js",
+              "bytes": 12711,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/delivery.d.ts",
+              "bytes": 1543,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/delivery.js",
+              "bytes": 2327,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/panel-core.d.ts",
+              "bytes": 4012,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/panel-core.js",
+              "bytes": 4002,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/task-editor.d.ts",
+              "bytes": 1924,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/task-editor.js",
+              "bytes": 5539,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/task-pane.d.ts",
+              "bytes": 1088,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/task-pane.js",
+              "bytes": 4200,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/transcript.d.ts",
+              "bytes": 2035,
+              "mode": 420
+            },
+            {
+              "path": "dist/panel/transcript.js",
+              "bytes": 6967,
+              "mode": 420
+            },
+            {
+              "path": "dist/policy.d.ts",
+              "bytes": 146,
+              "mode": 420
+            },
+            {
+              "path": "dist/policy.js",
+              "bytes": 1019,
+              "mode": 420
+            },
+            {
+              "path": "dist/registry.d.ts",
+              "bytes": 220,
+              "mode": 420
+            },
+            {
+              "path": "dist/registry.js",
+              "bytes": 399,
+              "mode": 420
+            },
+            {
+              "path": "dist/session-text.d.ts",
+              "bytes": 766,
+              "mode": 420
+            },
+            {
+              "path": "dist/session-text.js",
+              "bytes": 4344,
+              "mode": 420
+            },
+            {
+              "path": "dist/stale-ctx.d.ts",
+              "bytes": 146,
+              "mode": 420
+            },
+            {
+              "path": "dist/stale-ctx.js",
+              "bytes": 880,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/buildArgv.d.ts",
+              "bytes": 725,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/buildArgv.js",
+              "bytes": 1463,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/exitSentinel.d.ts",
+              "bytes": 495,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/exitSentinel.js",
+              "bytes": 1536,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/failure-diagnostics.d.ts",
+              "bytes": 476,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/failure-diagnostics.js",
+              "bytes": 2004,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/herdr.d.ts",
+              "bytes": 840,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/herdr.js",
+              "bytes": 31266,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/runSdk.d.ts",
+              "bytes": 1425,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/runSdk.js",
+              "bytes": 4153,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/sdkBackground.d.ts",
+              "bytes": 693,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/sdkBackground.js",
+              "bytes": 2598,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/skills.d.ts",
+              "bytes": 349,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/skills.js",
+              "bytes": 1285,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/steer.d.ts",
+              "bytes": 389,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/steer.js",
+              "bytes": 896,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/terminalBackend.d.ts",
+              "bytes": 2199,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/terminalBackend.js",
+              "bytes": 6853,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/tmux.d.ts",
+              "bytes": 1148,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/tmux.js",
+              "bytes": 6192,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/waitCompletion.d.ts",
+              "bytes": 900,
+              "mode": 420
+            },
+            {
+              "path": "dist/subagent/waitCompletion.js",
+              "bytes": 5117,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-admission.d.ts",
+              "bytes": 117,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-admission.js",
+              "bytes": 629,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-control-api.d.ts",
+              "bytes": 1076,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-control-api.js",
+              "bytes": 5069,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-control.d.ts",
+              "bytes": 2082,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-control.js",
+              "bytes": 7647,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-cwd.d.ts",
+              "bytes": 248,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-cwd.js",
+              "bytes": 1122,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-widget.d.ts",
+              "bytes": 1106,
+              "mode": 420
+            },
+            {
+              "path": "dist/task-widget.js",
+              "bytes": 8504,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/foregroundProgress.d.ts",
+              "bytes": 469,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/foregroundProgress.js",
+              "bytes": 1240,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/index.d.ts",
+              "bytes": 359,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/index.js",
+              "bytes": 359,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/prompt.d.ts",
+              "bytes": 458,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/prompt.js",
+              "bytes": 2661,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/renderCall.d.ts",
+              "bytes": 324,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/renderCall.js",
+              "bytes": 1184,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/renderResult.d.ts",
+              "bytes": 327,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/renderResult.js",
+              "bytes": 409,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/renderTaskResultBody.d.ts",
+              "bytes": 797,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/renderTaskResultBody.js",
+              "bytes": 5527,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/schema.d.ts",
+              "bytes": 836,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/schema.js",
+              "bytes": 3296,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/taskComplete.d.ts",
+              "bytes": 413,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/taskComplete.js",
+              "bytes": 1266,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/taskTitle.d.ts",
+              "bytes": 256,
+              "mode": 420
+            },
+            {
+              "path": "dist/tool/taskTitle.js",
+              "bytes": 672,
+              "mode": 420
+            },
+            {
+              "path": "dist/types.d.ts",
+              "bytes": 2315,
+              "mode": 420
+            },
+            {
+              "path": "dist/types.js",
+              "bytes": 11,
+              "mode": 420
+            },
+            {
+              "path": "LICENSE",
+              "bytes": 1056,
+              "mode": 420
+            },
+            {
+              "path": "media/demo-background-task.webp",
+              "bytes": 10085562,
+              "mode": 420
+            },
+            {
+              "path": "media/demo.png",
+              "bytes": 73114,
+              "mode": 420
+            },
+            {
+              "path": "package.json",
+              "bytes": 2654,
+              "mode": 420
+            },
+            {
+              "path": "README.md",
+              "bytes": 15705,
+              "mode": 420
+            }
+          ]
+        }
+      },
+      "source": {
+        "repository": "https://github.com/heyhuynhgiabuu/pi-task",
+        "registryRepository": "git+https://github.com/heyhuynhgiabuu/pi-task.git",
+        "auditedCommit": "ed74128ce24bc30c7a41b190ef0f0db337bea353",
+        "artifactCommit": "ed74128ce24bc30c7a41b190ef0f0db337bea353",
+        "artifactCommitEvidence": "npm-gitHead",
+        "sourceMatchesArtifact": "matches"
+      },
+      "packageMetadata": {
+        "license": "MIT",
+        "licenseStatus": "declared-and-file-present",
+        "licenseFiles": [
+          "LICENSE"
+        ],
+        "engines": {},
+        "peerDependencies": {
+          "@earendil-works/pi-ai": "^0.84.1",
+          "@earendil-works/pi-coding-agent": "*",
+          "@earendil-works/pi-tui": "*",
+          "typebox": "*"
+        },
+        "dependencies": {},
+        "scripts": {
+          "build": "tsc",
+          "typecheck": "tsc --noEmit",
+          "test": "tsx --test test/helpers.test.ts test/prompt.test.ts test/frontmatter.test.ts test/renderHint.test.ts test/polling.test.ts test/taskWidget.test.ts test/sdkWidgetEvents.test.ts test/sdkBackground.test.ts test/sdkPolling.test.ts test/widgetLifecycle.test.ts test/handles.test.ts test/terminalBackend.test.ts test/herdrBackend.test.ts test/exitSentinel.test.ts test/waitCompletion.test.ts test/restore.test.ts test/lifecycleCompletion.test.ts test/failure-diagnostics.test.ts test/taskTitle.test.ts test/modelSelection.test.ts test/taskAdmission.test.ts test/taskControl.test.ts test/fastMode.test.ts test/panelCore.test.ts test/transcript.test.ts test/deliveryGuard.test.ts test/panelWidget.test.ts",
+          "smoke": "tsx test/smoke.ts",
+          "prepack": "npm run build",
+          "postversion": "git push --follow-tags"
+        },
+        "bin": {
+          "pi-task": "dist/index.js"
+        },
+        "pi": {
+          "extensions": [
+            "./dist/index.js"
+          ],
+          "video": "https://github.com/heyhuynhgiabuu/pi-task/releases/download/v0.2.0/demo-background-task.mp4",
+          "image": "https://raw.githubusercontent.com/heyhuynhgiabuu/pi-task/main/media/demo.png"
+        }
+      },
+      "compatibilityMatrix": {
+        "activation": {
+          "profile": "minimal",
+          "state": "disabled"
+        },
+        "pi": [
+          {
+            "version": "0.84.2",
+            "status": "unverified"
+          }
+        ],
+        "node": [
+          {
+            "major": 22,
+            "status": "unverified"
+          },
+          {
+            "major": 24,
+            "status": "unverified"
+          }
+        ],
+        "evidence": "Package metadata and source were audited; optional-provider load and behavior are outside Phase 1."
+      },
+      "observedSurface": {
+        "tools": [
+          "task (default; renameable with PI_TASK_TOOL_NAME)"
+        ],
+        "commands": [
+          "task-sessions"
+        ],
+        "flags": [
+          "fast"
+        ],
+        "configPaths": [
+          ".pi/agents/*.md",
+          "~/.pi/agent/agents/*.md",
+          ".pi/artifacts/",
+          ".pi/task-registry.json",
+          ".pi/task-session-history.json"
+        ],
+        "environment": [
+          "PI_TASK_BACKEND",
+          "PI_TASK_TOOL_NAME",
+          "PI_TASK_TOOL_DISABLED",
+          "PI_TASK_CHILD_NO_EXTENSIONS",
+          "PI_TASK_COMPLETION_DELIVERY",
+          "PI_TASK_TMUX_SPLIT"
+        ],
+        "sideEffects": [
+          "spawns Pi/tmux/HerdR/SDK children",
+          "writes task registries and child sessions",
+          "may run foreground or background work"
+        ],
+        "evidence": "static package/source audit; not enabled or behavior-smoked in Phase 1"
+      },
+      "lastVerifiedAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "srcwalkWrapper",
+      "capability": "source-navigation-wrapper",
+      "classification": "recommended-design-source",
+      "phase1State": "disabled",
+      "futurePolicy": "disabled-when-harness-wrapper-active",
+      "npm": {
+        "name": "@sting8k/pi-srcwalk",
+        "version": "2.0.0",
+        "spec": "@sting8k/pi-srcwalk@2.0.0",
+        "integrity": "sha512-UW2eoF18Y5eCWiNXbKDY06tvVXeQpJPiemayK1z7vls+rO/nlt/yZO8bVSMPtLRODjyZI5dTw5wACLR5YYMcDA==",
+        "shasum": "000a766d87526009427dd6b572b5b01e41b7766c",
+        "tarball": "https://registry.npmjs.org/@sting8k/pi-srcwalk/-/pi-srcwalk-2.0.0.tgz",
+        "registryGitHead": "2970aec893756621860e663107a165c7f6b538c9",
+        "attestationsUrl": "https://registry.npmjs.org/-/npm/v1/attestations/@sting8k%2fpi-srcwalk@2.0.0",
+        "packed": {
+          "filename": "sting8k-pi-srcwalk-2.0.0.tgz",
+          "tarballBytes": 7720,
+          "unpackedBytes": 20917,
+          "fileCount": 7,
+          "files": [
+            {
+              "path": "extensions/pi-srcwalk/index.ts",
+              "bytes": 6376,
+              "mode": 420
+            },
+            {
+              "path": "package.json",
+              "bytes": 1450,
+              "mode": 420
+            },
+            {
+              "path": "README.md",
+              "bytes": 3522,
+              "mode": 420
+            },
+            {
+              "path": "src/args.ts",
+              "bytes": 3601,
+              "mode": 420
+            },
+            {
+              "path": "src/batch.ts",
+              "bytes": 3223,
+              "mode": 420
+            },
+            {
+              "path": "src/runner.ts",
+              "bytes": 2385,
+              "mode": 420
+            },
+            {
+              "path": "tsconfig.json",
+              "bytes": 360,
+              "mode": 420
+            }
+          ]
+        }
+      },
+      "source": {
+        "repository": "https://github.com/sting8k/pi-srcwalk",
+        "registryRepository": "git+https://github.com/sting8k/pi-srcwalk.git",
+        "auditedCommit": "2970aec893756621860e663107a165c7f6b538c9",
+        "artifactCommit": "2970aec893756621860e663107a165c7f6b538c9",
+        "artifactCommitEvidence": "npm-gitHead",
+        "sourceMatchesArtifact": "matches"
+      },
+      "packageMetadata": {
+        "license": "MIT",
+        "licenseStatus": "declared-metadata-only",
+        "licenseFiles": [],
+        "engines": {
+          "node": ">=22.19.0"
+        },
+        "peerDependencies": {
+          "@earendil-works/pi-coding-agent": ">=0.74.0 <1.0.0",
+          "@earendil-works/pi-tui": ">=0.74.0 <1.0.0",
+          "typebox": ">=1.1.24 <2.0.0"
+        },
+        "dependencies": {},
+        "scripts": {
+          "check:ts": "tsc --noEmit",
+          "test": "node --no-deprecation --import 'data:text/javascript,import { register } from \"node:module\"; import { pathToFileURL } from \"node:url\"; register(\"ts-node/esm\", pathToFileURL(\"./\"));' --test tests/**/*.test.ts"
+        },
+        "bin": {},
+        "pi": {
+          "extensions": [
+            "./extensions/pi-srcwalk/index.ts"
+          ]
+        }
+      },
+      "compatibilityMatrix": {
+        "activation": {
+          "profile": "minimal",
+          "state": "disabled"
+        },
+        "pi": [
+          {
+            "version": "0.84.2",
+            "status": "unverified"
+          }
+        ],
+        "node": [
+          {
+            "major": 22,
+            "status": "unverified"
+          },
+          {
+            "major": 24,
+            "status": "unverified"
+          }
+        ],
+        "evidence": "Package metadata and source were audited; optional-provider load and behavior are outside Phase 1."
+      },
+      "observedSurface": {
+        "tools": [
+          "srcwalk"
+        ],
+        "commands": [],
+        "flags": [],
+        "configPaths": [],
+        "environment": [
+          "PATH (srcwalk binary lookup)"
+        ],
+        "sideEffects": [
+          "spawns srcwalk directly without a shell",
+          "reads paths requested through the CLI"
+        ],
+        "evidence": "static package/source audit; not enabled or behavior-smoked in Phase 1"
+      },
+      "lastVerifiedAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "srcwalkBinary",
+      "capability": "source-navigation-binary",
+      "classification": "recommended-managed-external",
+      "phase1State": "disabled",
+      "futurePolicy": "auto-detect-exact-version",
+      "npm": {
+        "name": "srcwalk",
+        "version": "1.7.0",
+        "spec": "srcwalk@1.7.0",
+        "integrity": "sha512-t4ULWGqGey+ach8kozDsph8WX6wlfy5RW5hoEZxGEJvHQa7Qjl9xN5mWJHttXQPgroI3kpYO0AsFcrlm2cvydw==",
+        "shasum": "47d0ee4318c3b48135377183cfed73953fa73a3b",
+        "tarball": "https://registry.npmjs.org/srcwalk/-/srcwalk-1.7.0.tgz",
+        "registryGitHead": "f52c8faf53a317647e144c3cb9dcbc95070b02f4",
+        "attestationsUrl": "https://registry.npmjs.org/-/npm/v1/attestations/srcwalk@1.7.0",
+        "packed": {
+          "filename": "srcwalk-1.7.0.tgz",
+          "tarballBytes": 4775,
+          "unpackedBytes": 14329,
+          "fileCount": 5,
+          "files": [
+            {
+              "path": "install.js",
+              "bytes": 8910,
+              "mode": 420
+            },
+            {
+              "path": "install.test.js",
+              "bytes": 3462,
+              "mode": 420
+            },
+            {
+              "path": "package.json",
+              "bytes": 859,
+              "mode": 420
+            },
+            {
+              "path": "README.md",
+              "bytes": 594,
+              "mode": 420
+            },
+            {
+              "path": "run.js",
+              "bytes": 504,
+              "mode": 493
+            }
+          ]
+        }
+      },
+      "source": {
+        "repository": "https://github.com/sting8k/srcwalk",
+        "registryRepository": "git+https://github.com/sting8k/srcwalk.git",
+        "auditedCommit": "f52c8faf53a317647e144c3cb9dcbc95070b02f4",
+        "artifactCommit": "f52c8faf53a317647e144c3cb9dcbc95070b02f4",
+        "artifactCommitEvidence": "npm-gitHead",
+        "sourceMatchesArtifact": "matches"
+      },
+      "packageMetadata": {
+        "license": "MIT",
+        "licenseStatus": "declared-metadata-only",
+        "licenseFiles": [],
+        "engines": {
+          "node": ">=14"
+        },
+        "peerDependencies": {},
+        "dependencies": {},
+        "scripts": {
+          "postinstall": "node install.js",
+          "test": "node install.test.js"
+        },
+        "bin": {
+          "srcwalk": "run.js"
+        },
+        "pi": null
+      },
+      "compatibilityMatrix": {
+        "activation": {
+          "profile": "minimal",
+          "state": "disabled"
+        },
+        "pi": [
+          {
+            "version": "0.84.2",
+            "status": "unverified"
+          }
+        ],
+        "node": [
+          {
+            "major": 22,
+            "status": "unverified"
+          },
+          {
+            "major": 24,
+            "status": "unverified"
+          }
+        ],
+        "evidence": "Package metadata and source were audited; optional-provider load and behavior are outside Phase 1."
+      },
+      "observedSurface": {
+        "tools": [],
+        "commands": [],
+        "flags": [],
+        "configPaths": [],
+        "environment": [
+          "PATH"
+        ],
+        "sideEffects": [
+          "npm postinstall downloads a prebuilt binary over HTTPS",
+          "reads repository files"
+        ],
+        "expectedVersionOutput": "srcwalk 1.7.0",
+        "evidence": "static package/source audit; not enabled or behavior-smoked in Phase 1"
+      },
+      "lastVerifiedAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "compactionExperimental",
+      "capability": "compaction-and-recall",
+      "classification": "deferred-experimental",
+      "phase1State": "disabled",
+      "futurePolicy": "disabled-pi-default-compaction",
+      "npm": {
+        "name": "@sting8k/pi-vcc",
+        "version": "0.6.0",
+        "spec": "@sting8k/pi-vcc@0.6.0",
+        "integrity": "sha512-wtEcivqZ4ZG6OiW6ae1fbNM8DDtuSqhNiV/Aa6VHWLrTYvHZMkjwgGoGoOD22uHcnAGsKVhGSl52sDgUqSJXfA==",
+        "shasum": "ea6bf0e76bc19fe2d01f30a1d788e3c428889f91",
+        "tarball": "https://registry.npmjs.org/@sting8k/pi-vcc/-/pi-vcc-0.6.0.tgz",
+        "registryGitHead": "09c4a74c070aa5cbe0561adc8f04205dfb093984",
+        "attestationsUrl": null,
+        "packed": {
+          "filename": "sting8k-pi-vcc-0.6.0.tgz",
+          "tarballBytes": 16221184,
+          "unpackedBytes": 16772452,
+          "fileCount": 76,
+          "files": [
+            {
+              "path": "benchmarks/benchmark.ts",
+              "bytes": 24234,
+              "mode": 420
+            },
+            {
+              "path": "benchmarks/README.md",
+              "bytes": 12176,
+              "mode": 420
+            },
+            {
+              "path": "CHANGELOG.md",
+              "bytes": 12079,
+              "mode": 420
+            },
+            {
+              "path": "demo.gif",
+              "bytes": 16406447,
+              "mode": 420
+            },
+            {
+              "path": "index.ts",
+              "bytes": 568,
+              "mode": 420
+            },
+            {
+              "path": "package.json",
+              "bytes": 576,
+              "mode": 420
+            },
+            {
+              "path": "README.md",
+              "bytes": 8960,
+              "mode": 420
+            },
+            {
+              "path": "scripts/audit-sessions.ts",
+              "bytes": 3935,
+              "mode": 420
+            },
+            {
+              "path": "scripts/benchmark-real-sessions.ts",
+              "bytes": 957,
+              "mode": 420
+            },
+            {
+              "path": "scripts/compare-before-after.ts",
+              "bytes": 1502,
+              "mode": 420
+            },
+            {
+              "path": "scripts/dump-branch-output.ts",
+              "bytes": 883,
+              "mode": 420
+            },
+            {
+              "path": "src/commands/pi-vcc.ts",
+              "bytes": 1387,
+              "mode": 420
+            },
+            {
+              "path": "src/commands/vcc-recall.ts",
+              "bytes": 3105,
+              "mode": 420
+            },
+            {
+              "path": "src/core/brief.ts",
+              "bytes": 15739,
+              "mode": 420
+            },
+            {
+              "path": "src/core/build-sections.ts",
+              "bytes": 3181,
+              "mode": 420
+            },
+            {
+              "path": "src/core/compact-args.ts",
+              "bytes": 1497,
+              "mode": 420
+            },
+            {
+              "path": "src/core/content.ts",
+              "bytes": 4621,
+              "mode": 420
+            },
+            {
+              "path": "src/core/drill-down.ts",
+              "bytes": 10369,
+              "mode": 420
+            },
+            {
+              "path": "src/core/filter-noise.ts",
+              "bytes": 1332,
+              "mode": 420
+            },
+            {
+              "path": "src/core/format-recall.ts",
+              "bytes": 3201,
+              "mode": 420
+            },
+            {
+              "path": "src/core/format.ts",
+              "bytes": 3049,
+              "mode": 420
+            },
+            {
+              "path": "src/core/lineage.ts",
+              "bytes": 714,
+              "mode": 420
+            },
+            {
+              "path": "src/core/load-messages.ts",
+              "bytes": 1074,
+              "mode": 420
+            },
+            {
+              "path": "src/core/normalize.ts",
+              "bytes": 2055,
+              "mode": 420
+            },
+            {
+              "path": "src/core/rank.ts",
+              "bytes": 12130,
+              "mode": 420
+            },
+            {
+              "path": "src/core/recall-scope.ts",
+              "bytes": 1140,
+              "mode": 420
+            },
+            {
+              "path": "src/core/render-entries.ts",
+              "bytes": 1927,
+              "mode": 420
+            },
+            {
+              "path": "src/core/report.ts",
+              "bytes": 6821,
+              "mode": 420
+            },
+            {
+              "path": "src/core/sanitize.ts",
+              "bytes": 236,
+              "mode": 420
+            },
+            {
+              "path": "src/core/search-entries.ts",
+              "bytes": 12814,
+              "mode": 420
+            },
+            {
+              "path": "src/core/settings.ts",
+              "bytes": 3537,
+              "mode": 420
+            },
+            {
+              "path": "src/core/skill-collapse.ts",
+              "bytes": 1123,
+              "mode": 420
+            },
+            {
+              "path": "src/core/summarize.ts",
+              "bytes": 8095,
+              "mode": 420
+            },
+            {
+              "path": "src/core/token-estimate.ts",
+              "bytes": 3504,
+              "mode": 420
+            },
+            {
+              "path": "src/core/tool-args.ts",
+              "bytes": 643,
+              "mode": 420
+            },
+            {
+              "path": "src/details.ts",
+              "bytes": 272,
+              "mode": 420
+            },
+            {
+              "path": "src/extract/commits.ts",
+              "bytes": 2413,
+              "mode": 420
+            },
+            {
+              "path": "src/extract/files.ts",
+              "bytes": 2705,
+              "mode": 420
+            },
+            {
+              "path": "src/extract/goals.ts",
+              "bytes": 3203,
+              "mode": 420
+            },
+            {
+              "path": "src/extract/preferences.ts",
+              "bytes": 1890,
+              "mode": 420
+            },
+            {
+              "path": "src/hooks/before-compact.ts",
+              "bytes": 29111,
+              "mode": 420
+            },
+            {
+              "path": "src/sections.ts",
+              "bytes": 196,
+              "mode": 420
+            },
+            {
+              "path": "src/tools/recall.ts",
+              "bytes": 7733,
+              "mode": 420
+            },
+            {
+              "path": "src/types.ts",
+              "bytes": 660,
+              "mode": 420
+            },
+            {
+              "path": "tests/before-compact-hook.test.ts",
+              "bytes": 35468,
+              "mode": 420
+            },
+            {
+              "path": "tests/before-compact.test.ts",
+              "bytes": 7601,
+              "mode": 420
+            },
+            {
+              "path": "tests/brief.test.ts",
+              "bytes": 14112,
+              "mode": 420
+            },
+            {
+              "path": "tests/build-sections.test.ts",
+              "bytes": 2334,
+              "mode": 420
+            },
+            {
+              "path": "tests/compile.test.ts",
+              "bytes": 3371,
+              "mode": 420
+            },
+            {
+              "path": "tests/content.test.ts",
+              "bytes": 925,
+              "mode": 420
+            },
+            {
+              "path": "tests/extract-files.test.ts",
+              "bytes": 1618,
+              "mode": 420
+            },
+            {
+              "path": "tests/extract-goals.test.ts",
+              "bytes": 3122,
+              "mode": 420
+            },
+            {
+              "path": "tests/extract-preferences.test.ts",
+              "bytes": 972,
+              "mode": 420
+            },
+            {
+              "path": "tests/filter-noise.test.ts",
+              "bytes": 2008,
+              "mode": 420
+            },
+            {
+              "path": "tests/fixtures.ts",
+              "bytes": 1236,
+              "mode": 420
+            },
+            {
+              "path": "tests/format-recall.test.ts",
+              "bytes": 998,
+              "mode": 420
+            },
+            {
+              "path": "tests/format.test.ts",
+              "bytes": 1993,
+              "mode": 420
+            },
+            {
+              "path": "tests/invisible-continue.test.ts",
+              "bytes": 3902,
+              "mode": 420
+            },
+            {
+              "path": "tests/lineage.test.ts",
+              "bytes": 963,
+              "mode": 420
+            },
+            {
+              "path": "tests/load-messages.test.ts",
+              "bytes": 2293,
+              "mode": 420
+            },
+            {
+              "path": "tests/normalize.test.ts",
+              "bytes": 3122,
+              "mode": 420
+            },
+            {
+              "path": "tests/pi-vcc-command.test.ts",
+              "bytes": 6632,
+              "mode": 420
+            },
+            {
+              "path": "tests/rank.test.ts",
+              "bytes": 12771,
+              "mode": 420
+            },
+            {
+              "path": "tests/real-sessions.test.ts",
+              "bytes": 1522,
+              "mode": 420
+            },
+            {
+              "path": "tests/recall-expand.test.ts",
+              "bytes": 579,
+              "mode": 420
+            },
+            {
+              "path": "tests/recall-scope.test.ts",
+              "bytes": 1023,
+              "mode": 420
+            },
+            {
+              "path": "tests/recall-tool-scope.test.ts",
+              "bytes": 2378,
+              "mode": 420
+            },
+            {
+              "path": "tests/recall-touched-drilldown.test.ts",
+              "bytes": 11898,
+              "mode": 420
+            },
+            {
+              "path": "tests/render-entries.test.ts",
+              "bytes": 2167,
+              "mode": 420
+            },
+            {
+              "path": "tests/report.test.ts",
+              "bytes": 2225,
+              "mode": 420
+            },
+            {
+              "path": "tests/sanitize.test.ts",
+              "bytes": 656,
+              "mode": 420
+            },
+            {
+              "path": "tests/search-entries.test.ts",
+              "bytes": 8230,
+              "mode": 420
+            },
+            {
+              "path": "tests/smart-keep.test.ts",
+              "bytes": 7057,
+              "mode": 420
+            },
+            {
+              "path": "tests/support/load-session.ts",
+              "bytes": 837,
+              "mode": 420
+            },
+            {
+              "path": "tests/support/real-sessions.ts",
+              "bytes": 1740,
+              "mode": 420
+            },
+            {
+              "path": "tests/token-estimate.test.ts",
+              "bytes": 2905,
+              "mode": 420
+            }
+          ]
+        }
+      },
+      "source": {
+        "repository": "https://github.com/sting8k/pi-vcc",
+        "registryRepository": "git+https://github.com/sting8k/pi-vcc.git",
+        "auditedCommit": "09c4a74c070aa5cbe0561adc8f04205dfb093984",
+        "artifactCommit": "09c4a74c070aa5cbe0561adc8f04205dfb093984",
+        "artifactCommitEvidence": "npm-gitHead",
+        "sourceMatchesArtifact": "matches"
+      },
+      "packageMetadata": {
+        "license": null,
+        "licenseStatus": "unverified",
+        "licenseFiles": [],
+        "engines": {},
+        "peerDependencies": {
+          "@earendil-works/pi-coding-agent": ">=0.74.0 <1.0.0",
+          "typebox": ">=1.1.24 <2.0.0"
+        },
+        "dependencies": {},
+        "scripts": {},
+        "bin": {},
+        "pi": {
+          "extensions": [
+            "./index.ts"
+          ]
+        }
+      },
+      "compatibilityMatrix": {
+        "activation": {
+          "profile": "minimal",
+          "state": "disabled"
+        },
+        "pi": [
+          {
+            "version": "0.84.2",
+            "status": "unverified"
+          }
+        ],
+        "node": [
+          {
+            "major": 22,
+            "status": "unverified"
+          },
+          {
+            "major": 24,
+            "status": "unverified"
+          }
+        ],
+        "evidence": "Package metadata and source were audited; optional-provider load and behavior are outside Phase 1."
+      },
+      "observedSurface": {
+        "tools": [
+          "vcc_recall"
+        ],
+        "commands": [
+          "pi-vcc",
+          "pi-vcc-recall"
+        ],
+        "flags": [],
+        "configPaths": [
+          "~/.pi/agent/pi-vcc-config.json",
+          "PI_VCC_CONFIG_PATH override"
+        ],
+        "environment": [
+          "PI_VCC_CONFIG_PATH"
+        ],
+        "sideEffects": [
+          "can override Pi compaction",
+          "reads raw session JSONL",
+          "writes/scaffolds compaction config"
+        ],
+        "evidence": "static package/source audit; not enabled or behavior-smoked in Phase 1"
+      },
+      "lastVerifiedAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "guardedEdit",
+      "capability": "guarded-editing",
+      "classification": "optional-hardened",
+      "phase1State": "disabled",
+      "futurePolicy": "disabled-builtin-edit-remains-default",
+      "npm": {
+        "name": "pi-snap-edit",
+        "version": "5.1.0",
+        "spec": "pi-snap-edit@5.1.0",
+        "integrity": "sha512-N1JOVpB6fAK6EosaO/DWFlq6k0pVehos6cfeiFSVmqOvsx3zphPsZGPgYfR5QaqaOEOeK0l9/q52cTUaSQiwAw==",
+        "shasum": "4367ff0e7bc0f81edf31035c154310533c7f94ed",
+        "tarball": "https://registry.npmjs.org/pi-snap-edit/-/pi-snap-edit-5.1.0.tgz",
+        "registryGitHead": "f7df22e471190bb6721951114faddad43cb6b794",
+        "attestationsUrl": null,
+        "packed": {
+          "filename": "pi-snap-edit-5.1.0.tgz",
+          "tarballBytes": 27408,
+          "unpackedBytes": 104453,
+          "fileCount": 17,
+          "files": [
+            {
+              "path": "LICENSE",
+              "bytes": 1056,
+              "mode": 420
+            },
+            {
+              "path": "package.json",
+              "bytes": 1040,
+              "mode": 420
+            },
+            {
+              "path": "README.md",
+              "bytes": 7616,
+              "mode": 420
+            },
+            {
+              "path": "src/active-tools.ts",
+              "bytes": 486,
+              "mode": 420
+            },
+            {
+              "path": "src/anchors.ts",
+              "bytes": 998,
+              "mode": 420
+            },
+            {
+              "path": "src/diff.ts",
+              "bytes": 1910,
+              "mode": 420
+            },
+            {
+              "path": "src/edit-error.ts",
+              "bytes": 3268,
+              "mode": 420
+            },
+            {
+              "path": "src/file-stat.ts",
+              "bytes": 801,
+              "mode": 420
+            },
+            {
+              "path": "src/fuzzy.ts",
+              "bytes": 6382,
+              "mode": 420
+            },
+            {
+              "path": "src/index.ts",
+              "bytes": 9263,
+              "mode": 420
+            },
+            {
+              "path": "src/match-helpers.ts",
+              "bytes": 2517,
+              "mode": 420
+            },
+            {
+              "path": "src/quick-edit.ts",
+              "bytes": 19413,
+              "mode": 420
+            },
+            {
+              "path": "src/read-hook.ts",
+              "bytes": 2198,
+              "mode": 420
+            },
+            {
+              "path": "src/render.ts",
+              "bytes": 2120,
+              "mode": 420
+            },
+            {
+              "path": "src/schemas.ts",
+              "bytes": 8682,
+              "mode": 420
+            },
+            {
+              "path": "src/target-edit.ts",
+              "bytes": 35456,
+              "mode": 420
+            },
+            {
+              "path": "src/text.ts",
+              "bytes": 1247,
+              "mode": 420
+            }
+          ]
+        }
+      },
+      "source": {
+        "repository": "https://github.com/sting8k/pi-snap-edit",
+        "registryRepository": null,
+        "auditedCommit": "f7df22e471190bb6721951114faddad43cb6b794",
+        "artifactCommit": "f7df22e471190bb6721951114faddad43cb6b794",
+        "artifactCommitEvidence": "npm-gitHead",
+        "sourceMatchesArtifact": "matches"
+      },
+      "packageMetadata": {
+        "license": "MIT",
+        "licenseStatus": "declared-and-file-present",
+        "licenseFiles": [
+          "LICENSE"
+        ],
+        "engines": {
+          "node": ">=20.6.0"
+        },
+        "peerDependencies": {
+          "@earendil-works/pi-coding-agent": "^0.78.0",
+          "@earendil-works/pi-tui": "^0.78.0"
+        },
+        "dependencies": {
+          "@sinclair/typebox": "^0.34.41"
+        },
+        "scripts": {
+          "typecheck": "tsc --noEmit -p tsconfig.json",
+          "test": "rm -rf tmp/test-dist && tsc -p tsconfig.test.json && node --test tmp/test-dist/test/*.test.js"
+        },
+        "bin": {},
+        "pi": {
+          "extensions": [
+            "./src/index.ts"
+          ]
+        }
+      },
+      "compatibilityMatrix": {
+        "activation": {
+          "profile": "minimal",
+          "state": "disabled"
+        },
+        "pi": [
+          {
+            "version": "0.84.2",
+            "status": "unverified"
+          }
+        ],
+        "node": [
+          {
+            "major": 22,
+            "status": "unverified"
+          },
+          {
+            "major": 24,
+            "status": "unverified"
+          }
+        ],
+        "evidence": "Package metadata and source were audited; optional-provider load and behavior are outside Phase 1."
+      },
+      "observedSurface": {
+        "tools": [
+          "quick_edit",
+          "target_edit"
+        ],
+        "commands": [],
+        "flags": [],
+        "configPaths": [],
+        "environment": [],
+        "sideEffects": [
+          "writes arbitrary resolved paths accepted by the tool",
+          "changes the active edit-tool set"
+        ],
+        "evidence": "static package/source audit; not enabled or behavior-smoked in Phase 1"
+      },
+      "lastVerifiedAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "peerExperimental",
+      "capability": "peer-messaging",
+      "classification": "deferred-herdr-profile",
+      "phase1State": "disabled",
+      "futurePolicy": "disabled",
+      "npm": {
+        "name": "@sting8k/pi-peer",
+        "version": "2.1.0",
+        "spec": "@sting8k/pi-peer@2.1.0",
+        "integrity": "sha512-+KrpTLdaMvxUxQAkAeMIULfPzta4ZmbztntT2S/cgPyrKA6rTOoVxw6wI21LnvxMocHwVAPVCS0iyT9ofUkBPA==",
+        "shasum": "ae3c4bffe105696f8e21d90ffb56544e70c5b205",
+        "tarball": "https://registry.npmjs.org/@sting8k/pi-peer/-/pi-peer-2.1.0.tgz",
+        "registryGitHead": "baf428dc0f8748e65c2396f572c039e1b1c4565e",
+        "attestationsUrl": null,
+        "packed": {
+          "filename": "sting8k-pi-peer-2.1.0.tgz",
+          "tarballBytes": 20535,
+          "unpackedBytes": 65695,
+          "fileCount": 10,
+          "files": [
+            {
+              "path": "LICENSE",
+              "bytes": 1062,
+              "mode": 420
+            },
+            {
+              "path": "package.json",
+              "bytes": 1314,
+              "mode": 420
+            },
+            {
+              "path": "pi-extension/pi-peer/herdr.ts",
+              "bytes": 5167,
+              "mode": 420
+            },
+            {
+              "path": "pi-extension/pi-peer/history.ts",
+              "bytes": 9887,
+              "mode": 420
+            },
+            {
+              "path": "pi-extension/pi-peer/index.ts",
+              "bytes": 630,
+              "mode": 420
+            },
+            {
+              "path": "pi-extension/pi-peer/protocol.ts",
+              "bytes": 15485,
+              "mode": 420
+            },
+            {
+              "path": "pi-extension/pi-peer/schemas.ts",
+              "bytes": 863,
+              "mode": 420
+            },
+            {
+              "path": "pi-extension/pi-peer/service.ts",
+              "bytes": 18958,
+              "mode": 420
+            },
+            {
+              "path": "pi-extension/pi-peer/storage.ts",
+              "bytes": 1436,
+              "mode": 420
+            },
+            {
+              "path": "README.md",
+              "bytes": 10893,
+              "mode": 420
+            }
+          ]
+        }
+      },
+      "source": {
+        "repository": "https://github.com/sting8k/pi-peer",
+        "registryRepository": "git+https://github.com/sting8k/pi-peer.git",
+        "auditedCommit": "baf428dc0f8748e65c2396f572c039e1b1c4565e",
+        "artifactCommit": "baf428dc0f8748e65c2396f572c039e1b1c4565e",
+        "artifactCommitEvidence": "npm-gitHead",
+        "sourceMatchesArtifact": "matches"
+      },
+      "packageMetadata": {
+        "license": "MIT",
+        "licenseStatus": "declared-and-file-present",
+        "licenseFiles": [
+          "LICENSE"
+        ],
+        "engines": {},
+        "peerDependencies": {
+          "@earendil-works/pi-coding-agent": "*",
+          "@sinclair/typebox": "*"
+        },
+        "dependencies": {},
+        "scripts": {
+          "test": "tsx --test test/peer/*.test.ts test/integration/*.test.ts",
+          "test:focused": "tsx --test test/peer/*.test.ts",
+          "test:integration": "tsx --test test/integration/*.test.ts",
+          "typecheck": "tsc"
+        },
+        "bin": {},
+        "pi": {
+          "extensions": [
+            "./pi-extension/pi-peer/index.ts"
+          ]
+        }
+      },
+      "compatibilityMatrix": {
+        "activation": {
+          "profile": "minimal",
+          "state": "disabled"
+        },
+        "pi": [
+          {
+            "version": "0.84.2",
+            "status": "unverified"
+          }
+        ],
+        "node": [
+          {
+            "major": 22,
+            "status": "unverified"
+          },
+          {
+            "major": 24,
+            "status": "unverified"
+          }
+        ],
+        "evidence": "Package metadata and source were audited; optional-provider load and behavior are outside Phase 1."
+      },
+      "observedSurface": {
+        "tools": [
+          "talk_sessions",
+          "talk_latest",
+          "talk_to"
+        ],
+        "commands": [],
+        "flags": [],
+        "configPaths": [
+          "workspace-scoped directory under ~/.pi/agent/pi-peer/talk/"
+        ],
+        "environment": [
+          "PI_PEER_DISABLED",
+          "PI_CODING_AGENT_DIR",
+          "HERDR_ENV",
+          "HERDR_PANE_ID",
+          "HERDR_SOCKET_PATH"
+        ],
+        "sideEffects": [
+          "polls HerdR peer state",
+          "writes mailbox/history files",
+          "injects peer messages into sessions"
+        ],
+        "evidence": "static package/source audit; not enabled or behavior-smoked in Phase 1"
+      },
+      "lastVerifiedAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "webResearch",
+      "capability": "web-research",
+      "classification": "optional-hardened",
+      "phase1State": "disabled",
+      "futurePolicy": "disabled-explicit-research-profile-only",
+      "npm": {
+        "name": "pi-web-access",
+        "version": "0.24.0",
+        "spec": "pi-web-access@0.24.0",
+        "integrity": "sha512-BVosva1tGDhHveaGpFnc++YS5+pzmWVzJ/5B+1xBavkRjAgyDvMpA1EfVL+GYIviAxXKck9JyRGVzo4ASV7snA==",
+        "shasum": "ddef685aa273ecfb8459193d3fbfad9490ad59a9",
+        "tarball": "https://registry.npmjs.org/pi-web-access/-/pi-web-access-0.24.0.tgz",
+        "registryGitHead": "3b875f574840eebae39e5fede0d99a5f7c71f482",
+        "attestationsUrl": null,
+        "packed": {
+          "filename": "pi-web-access-0.24.0.tgz",
+          "tarballBytes": 6544873,
+          "unpackedBytes": 7465072,
+          "fileCount": 68,
+          "files": [
+            {
+              "path": "activity.ts",
+              "bytes": 2130,
+              "mode": 420
+            },
+            {
+              "path": "anysearch.ts",
+              "bytes": 6878,
+              "mode": 420
+            },
+            {
+              "path": "auth-fetch.ts",
+              "bytes": 6216,
+              "mode": 420
+            },
+            {
+              "path": "banner.png",
+              "bytes": 1276766,
+              "mode": 420
+            },
+            {
+              "path": "bocha.ts",
+              "bytes": 8379,
+              "mode": 420
+            },
+            {
+              "path": "brave.ts",
+              "bytes": 7248,
+              "mode": 420
+            },
+            {
+              "path": "brightdata-unlocker.ts",
+              "bytes": 10200,
+              "mode": 420
+            },
+            {
+              "path": "brightdata.ts",
+              "bytes": 26234,
+              "mode": 420
+            },
+            {
+              "path": "CHANGELOG.md",
+              "bytes": 66575,
+              "mode": 420
+            },
+            {
+              "path": "chrome-cookies.ts",
+              "bytes": 21942,
+              "mode": 420
+            },
+            {
+              "path": "content-find.ts",
+              "bytes": 5500,
+              "mode": 420
+            },
+            {
+              "path": "credential-source.ts",
+              "bytes": 6239,
+              "mode": 420
+            },
+            {
+              "path": "curator-page.ts",
+              "bytes": 118524,
+              "mode": 420
+            },
+            {
+              "path": "curator-server.ts",
+              "bytes": 25795,
+              "mode": 420
+            },
+            {
+              "path": "datalab-pdf-extract.ts",
+              "bytes": 16877,
+              "mode": 420
+            },
+            {
+              "path": "declared-web-links.ts",
+              "bytes": 5666,
+              "mode": 420
+            },
+            {
+              "path": "duckduckgo.ts",
+              "bytes": 4727,
+              "mode": 420
+            },
+            {
+              "path": "exa.ts",
+              "bytes": 15940,
+              "mode": 420
+            },
+            {
+              "path": "extract.ts",
+              "bytes": 47535,
+              "mode": 420
+            },
+            {
+              "path": "feature-config.ts",
+              "bytes": 813,
+              "mode": 420
+            },
+            {
+              "path": "fetch-params.ts",
+              "bytes": 3169,
+              "mode": 420
+            },
+            {
+              "path": "firecrawl.ts",
+              "bytes": 15879,
+              "mode": 420
+            },
+            {
+              "path": "gemini-api.ts",
+              "bytes": 9644,
+              "mode": 420
+            },
+            {
+              "path": "gemini-pdf-extract.ts",
+              "bytes": 4233,
+              "mode": 420
+            },
+            {
+              "path": "gemini-search.ts",
+              "bytes": 35109,
+              "mode": 420
+            },
+            {
+              "path": "gemini-url-context.ts",
+              "bytes": 4026,
+              "mode": 420
+            },
+            {
+              "path": "gemini-web-config.ts",
+              "bytes": 1553,
+              "mode": 420
+            },
+            {
+              "path": "gemini-web.ts",
+              "bytes": 15659,
+              "mode": 420
+            },
+            {
+              "path": "github-api.ts",
+              "bytes": 5013,
+              "mode": 420
+            },
+            {
+              "path": "github-extract.ts",
+              "bytes": 20459,
+              "mode": 420
+            },
+            {
+              "path": "index.ts",
+              "bytes": 138409,
+              "mode": 420
+            },
+            {
+              "path": "jina-search.ts",
+              "bytes": 9852,
+              "mode": 420
+            },
+            {
+              "path": "kagi.ts",
+              "bytes": 10911,
+              "mode": 420
+            },
+            {
+              "path": "LICENSE",
+              "bytes": 1068,
+              "mode": 420
+            },
+            {
+              "path": "ollama.ts",
+              "bytes": 9753,
+              "mode": 420
+            },
+            {
+              "path": "openai-search.ts",
+              "bytes": 17796,
+              "mode": 420
+            },
+            {
+              "path": "package.json",
+              "bytes": 1838,
+              "mode": 420
+            },
+            {
+              "path": "page-query.ts",
+              "bytes": 4437,
+              "mode": 420
+            },
+            {
+              "path": "parallel-mcp.ts",
+              "bytes": 10017,
+              "mode": 420
+            },
+            {
+              "path": "parallel.ts",
+              "bytes": 13257,
+              "mode": 420
+            },
+            {
+              "path": "pdf-extract.ts",
+              "bytes": 10179,
+              "mode": 420
+            },
+            {
+              "path": "perplexity.ts",
+              "bytes": 6057,
+              "mode": 420
+            },
+            {
+              "path": "pi-web-fetch-demo.mp4",
+              "bytes": 5126335,
+              "mode": 420
+            },
+            {
+              "path": "promise-try.d.ts",
+              "bytes": 186,
+              "mode": 420
+            },
+            {
+              "path": "querit.ts",
+              "bytes": 13910,
+              "mode": 420
+            },
+            {
+              "path": "query-rewrite.ts",
+              "bytes": 2620,
+              "mode": 420
+            },
+            {
+              "path": "README.md",
+              "bytes": 78690,
+              "mode": 420
+            },
+            {
+              "path": "render-search-error.ts",
+              "bytes": 6659,
+              "mode": 420
+            },
+            {
+              "path": "rsc-extract.ts",
+              "bytes": 11430,
+              "mode": 420
+            },
+            {
+              "path": "search1api.ts",
+              "bytes": 10054,
+              "mode": 420
+            },
+            {
+              "path": "searchinfinity.ts",
+              "bytes": 9624,
+              "mode": 420
+            },
+            {
+              "path": "searxng.ts",
+              "bytes": 8664,
+              "mode": 420
+            },
+            {
+              "path": "SECURITY.md",
+              "bytes": 416,
+              "mode": 420
+            },
+            {
+              "path": "serpbase.ts",
+              "bytes": 8550,
+              "mode": 420
+            },
+            {
+              "path": "serpdive.ts",
+              "bytes": 10516,
+              "mode": 420
+            },
+            {
+              "path": "serper.ts",
+              "bytes": 7811,
+              "mode": 420
+            },
+            {
+              "path": "source-check.ts",
+              "bytes": 11797,
+              "mode": 420
+            },
+            {
+              "path": "ssrf-protection.ts",
+              "bytes": 19507,
+              "mode": 420
+            },
+            {
+              "path": "storage.ts",
+              "bytes": 18440,
+              "mode": 420
+            },
+            {
+              "path": "summary-model-scope.ts",
+              "bytes": 4247,
+              "mode": 420
+            },
+            {
+              "path": "summary-review.ts",
+              "bytes": 15178,
+              "mode": 420
+            },
+            {
+              "path": "tavily.ts",
+              "bytes": 7295,
+              "mode": 420
+            },
+            {
+              "path": "tinyfish.ts",
+              "bytes": 13323,
+              "mode": 420
+            },
+            {
+              "path": "utils.ts",
+              "bytes": 6744,
+              "mode": 420
+            },
+            {
+              "path": "valyu.ts",
+              "bytes": 7770,
+              "mode": 420
+            },
+            {
+              "path": "video-extract.ts",
+              "bytes": 12357,
+              "mode": 420
+            },
+            {
+              "path": "xai-search.ts",
+              "bytes": 13303,
+              "mode": 420
+            },
+            {
+              "path": "youtube-extract.ts",
+              "bytes": 11144,
+              "mode": 420
+            }
+          ]
+        }
+      },
+      "source": {
+        "repository": "https://github.com/nicobailon/pi-web-access",
+        "registryRepository": "git+https://github.com/nicobailon/pi-web-access.git",
+        "auditedCommit": "3b875f574840eebae39e5fede0d99a5f7c71f482",
+        "artifactCommit": "3b875f574840eebae39e5fede0d99a5f7c71f482",
+        "artifactCommitEvidence": "npm-gitHead",
+        "sourceMatchesArtifact": "matches"
+      },
+      "packageMetadata": {
+        "license": "MIT",
+        "licenseStatus": "declared-and-file-present",
+        "licenseFiles": [
+          "LICENSE"
+        ],
+        "engines": {},
+        "peerDependencies": {
+          "@earendil-works/pi-ai": "*",
+          "@earendil-works/pi-coding-agent": "*",
+          "@earendil-works/pi-tui": "*"
+        },
+        "dependencies": {
+          "@mozilla/readability": "^0.6.0",
+          "linkedom": "^0.16.0",
+          "p-limit": "^6.1.0",
+          "promise.try": "^2.0.1",
+          "turndown": "^7.2.0",
+          "typebox": "^1.1.38",
+          "unpdf": "^1.6.2",
+          "undici": "^8.9.0"
+        },
+        "scripts": {
+          "test": "node --test",
+          "typecheck": "tsc",
+          "audit:runtime": "npm audit --omit=dev --omit=peer"
+        },
+        "bin": {},
+        "pi": {
+          "extensions": [
+            "./index.ts"
+          ],
+          "video": "https://github.com/nicobailon/pi-web-access/raw/refs/heads/main/pi-web-fetch-demo.mp4"
+        }
+      },
+      "compatibilityMatrix": {
+        "activation": {
+          "profile": "minimal",
+          "state": "disabled"
+        },
+        "pi": [
+          {
+            "version": "0.84.2",
+            "status": "unverified"
+          }
+        ],
+        "node": [
+          {
+            "major": 22,
+            "status": "unverified"
+          },
+          {
+            "major": 24,
+            "status": "unverified"
+          }
+        ],
+        "evidence": "Package metadata and source were audited; optional-provider load and behavior are outside Phase 1."
+      },
+      "observedSurface": {
+        "tools": [
+          "web_search",
+          "source_check",
+          "fetch_content",
+          "get_search_content"
+        ],
+        "commands": [
+          "websearch",
+          "curator",
+          "google-account",
+          "search"
+        ],
+        "flags": [],
+        "configPaths": [
+          "$PI_CODING_AGENT_DIR/web-search.json",
+          "$XDG_CONFIG_HOME/pi/web-search.json",
+          "~/.pi/web-search.json"
+        ],
+        "environment": [
+          "PI_CODING_AGENT_DIR",
+          "XDG_CONFIG_HOME",
+          "provider API-key variables"
+        ],
+        "sideEffects": [
+          "external network egress",
+          "optional browser-cookie/auth access",
+          "cache/temp/clone writes",
+          "optional browser curator",
+          "optional media analysis"
+        ],
+        "evidence": "static package/source audit; not enabled or behavior-smoked in Phase 1"
+      },
+      "lastVerifiedAt": "2026-08-20T00:00:00.000Z"
+    }
+  ]
+}

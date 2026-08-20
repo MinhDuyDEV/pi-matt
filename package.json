@@ -1,0 +1,59 @@
+{
+  "name": "pi-matt-harness",
+  "version": "0.1.0",
+  "description": "Unofficial Pi compatibility package for a pinned mattpocock/skills core",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "agent-skills",
+    "mattpocock-skills"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "files": [
+    "dist/",
+    "generated/",
+    "matt-core.lock.json",
+    "capabilities.lock.json",
+    "schemas/",
+    "licenses/",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./dist/extensions/index.js"
+    ],
+    "skills": [
+      "./generated/skills"
+    ]
+  },
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "build": "npm run clean && tsc -p tsconfig.json",
+    "sync:upstream": "node scripts/sync-upstream.mjs",
+    "generate": "node scripts/generate-skills.mjs",
+    "diff:upstream": "node scripts/diff-upstream.mjs",
+    "verify:vendor": "node scripts/verify-vendor.mjs",
+    "validate:static": "node scripts/validate-static.mjs",
+    "validate:schemas": "node scripts/validate-schemas.mjs",
+    "refresh:capabilities": "node scripts/refresh-capabilities-lock.mjs",
+    "verify:capabilities": "node scripts/verify-capabilities.mjs",
+    "test:unit": "node --test tests/*.test.mjs",
+    "test": "npm run build && npm run test:unit && npm run validate:schemas && npm run validate:static && npm run verify:capabilities",
+    "smoke:package": "npm run build && node scripts/package-smoke-test.mjs",
+    "check": "npm test && npm run smoke:package",
+    "prepack": "npm run build && npm run validate:schemas && npm run validate:static && npm run verify:capabilities"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "0.84.2",
+    "@types/node": "24.10.1",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "typescript": "5.9.3",
+    "yaml": "2.9.0"
+  }
+}

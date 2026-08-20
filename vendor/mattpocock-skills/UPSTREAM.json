@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/mattpocock/skills",
+  "requestedRef": "885e2ca4d842d139e9aef4e48d366c63cb1b8013",
+  "resolvedCommit": "885e2ca4d842d139e9aef4e48d366c63cb1b8013",
+  "sourceCommitDate": "2026-08-19T14:09:18+01:00",
+  "upstreamVersion": "1.2.3",
+  "promotedManifestHash": "sha256:e531ddc6560515397ac32d93334fa3eb586b6b6bcc2e472c3646641fd3d2b951",
+  "promotedCount": 25
+}

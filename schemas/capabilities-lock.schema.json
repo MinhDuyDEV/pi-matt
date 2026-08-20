@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pi-matt-harness:schema:capabilities-lock:v1",
+  "title": "Pi-Matt optional capability provenance lock",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "auditedAt",
+    "piBaseline",
+    "defaultProfile",
+    "optionalPackagesEnabledByDefault",
+    "packages"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "auditedAt": { "type": "string", "format": "date-time" },
+    "piBaseline": { "type": "string" },
+    "defaultProfile": { "const": "minimal" },
+    "optionalPackagesEnabledByDefault": { "const": false },
+    "packages": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/package" }
+    }
+  },
+  "$defs": {
+    "stringArray": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "stringMap": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "package": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "capability",
+        "classification",
+        "phase1State",
+        "futurePolicy",
+        "npm",
+        "source",
+        "packageMetadata",
+        "compatibilityMatrix",
+        "observedSurface",
+        "lastVerifiedAt"
+      ],
+      "properties": {
+        "id": { "type": "string" },
+        "capability": { "type": "string" },
+        "classification": { "type": "string" },
+        "phase1State": { "const": "disabled" },
+        "futurePolicy": { "type": "string" },
+        "lastVerifiedAt": { "type": "string", "format": "date-time" },
+        "npm": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "version",
+            "spec",
+            "integrity",
+            "shasum",
+            "tarball",
+            "registryGitHead",
+            "attestationsUrl",
+            "packed"
+          ],
+          "properties": {
+            "name": { "type": "string" },
+            "version": { "type": "string" },
+            "spec": { "type": "string" },
+            "integrity": { "type": "string", "pattern": "^sha512-" },
+            "shasum": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+            "tarball": { "type": "string", "format": "uri" },
+            "registryGitHead": { "type": ["string", "null"] },
+            "attestationsUrl": { "type": ["string", "null"] },
+            "packed": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["filename", "tarballBytes", "unpackedBytes", "fileCount", "files"],
+              "properties": {
+                "filename": { "type": "string" },
+                "tarballBytes": { "type": "integer", "minimum": 1 },
+                "unpackedBytes": { "type": "integer", "minimum": 1 },
+                "fileCount": { "type": "integer", "minimum": 1 },
+                "files": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["path", "bytes", "mode"],
+                    "properties": {
+                      "path": { "type": "string" },
+                      "bytes": { "type": "integer", "minimum": 0 },
+                      "mode": { "type": "integer", "minimum": 0 }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "repository",
+            "registryRepository",
+            "auditedCommit",
+            "artifactCommit",
+            "artifactCommitEvidence",
+            "sourceMatchesArtifact"
+          ],
+          "properties": {
+            "repository": { "type": "string", "format": "uri" },
+            "directory": { "type": "string" },
+            "registryRepository": { "type": ["string", "null"] },
+            "auditedCommit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+            "artifactCommit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+            "artifactCommitEvidence": {
+              "enum": ["npm-gitHead", "npm-slsa-attestation", "unverified"]
+            },
+            "sourceMatchesArtifact": { "enum": ["matches", "differs", "unverified"] }
+          }
+        },
+        "packageMetadata": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "license",
+            "licenseStatus",
+            "licenseFiles",
+            "engines",
+            "peerDependencies",
+            "dependencies",
+            "scripts",
+            "bin",
+            "pi"
+          ],
+          "properties": {
+            "license": { "type": ["string", "null"] },
+            "licenseStatus": {
+              "enum": ["declared-and-file-present", "declared-metadata-only", "unverified"]
+            },
+            "licenseFiles": { "$ref": "#/$defs/stringArray" },
+            "engines": { "$ref": "#/$defs/stringMap" },
+            "peerDependencies": { "$ref": "#/$defs/stringMap" },
+            "dependencies": { "$ref": "#/$defs/stringMap" },
+            "scripts": { "$ref": "#/$defs/stringMap" },
+            "bin": { "$ref": "#/$defs/stringMap" },
+            "pi": { "type": ["object", "null"], "additionalProperties": true }
+          }
+        },
+        "compatibilityMatrix": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["activation", "pi", "node", "evidence"],
+          "properties": {
+            "activation": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["profile", "state"],
+              "properties": {
+                "profile": { "const": "minimal" },
+                "state": { "const": "disabled" }
+              }
+            },
+            "pi": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["version", "status"],
+                "properties": {
+                  "version": { "type": "string" },
+                  "status": { "const": "unverified" }
+                }
+              }
+            },
+            "node": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["major", "status"],
+                "properties": {
+                  "major": { "enum": [22, 24] },
+                  "status": { "const": "unverified" }
+                }
+              }
+            },
+            "evidence": { "type": "string", "minLength": 1 }
+          }
+        },
+        "observedSurface": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tools",
+            "commands",
+            "flags",
+            "configPaths",
+            "environment",
+            "sideEffects",
+            "evidence"
+          ],
+          "properties": {
+            "tools": { "$ref": "#/$defs/stringArray" },
+            "commands": { "$ref": "#/$defs/stringArray" },
+            "flags": { "$ref": "#/$defs/stringArray" },
+            "configPaths": { "$ref": "#/$defs/stringArray" },
+            "environment": { "$ref": "#/$defs/stringArray" },
+            "sideEffects": { "$ref": "#/$defs/stringArray" },
+            "expectedVersionOutput": { "type": "string" },
+            "evidence": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

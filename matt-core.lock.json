@@ -1,0 +1,1961 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/mattpocock/skills",
+  "requestedRef": "885e2ca4d842d139e9aef4e48d366c63cb1b8013",
+  "resolvedCommit": "885e2ca4d842d139e9aef4e48d366c63cb1b8013",
+  "sourceCommitDate": "2026-08-19T14:09:18+01:00",
+  "upstreamVersion": "1.2.3",
+  "piBaseline": "0.84.2",
+  "promotedManifestPath": ".claude-plugin/plugin.json",
+  "promotedManifestHash": "sha256:e531ddc6560515397ac32d93334fa3eb586b6b6bcc2e472c3646641fd3d2b951",
+  "invocationPolicyPath": ".agents/invocation.md",
+  "invocationPolicyHash": "sha256:41f2f02a15d9c93818c209c4320184ceab75aa45bce6c93a8df7f27935ec3cbb",
+  "upstreamLicensePath": "LICENSE",
+  "upstreamLicenseHash": "sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+  "generation": {
+    "tool": "pi-matt-harness",
+    "version": "0.1.0",
+    "formatVersion": 1,
+    "adapters": []
+  },
+  "inventory": {
+    "promotedCount": 25,
+    "userInvoked": 14,
+    "modelInvoked": 11,
+    "promotedFileCount": 74,
+    "promotedBytes": 202725
+  },
+  "skills": [
+    {
+      "manifestIndex": 0,
+      "name": "ask-matt",
+      "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+      "invocation": "user",
+      "directoryName": "ask-matt",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/ask-matt",
+      "generatedPath": "generated/skills/ask-matt/SKILL.md",
+      "sidecarPath": "skills/engineering/ask-matt/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:07592650407fd843bd14d26c161d2a83c50ab23336a955b68c632b641b758589",
+      "generatedHash": "sha256:07592650407fd843bd14d26c161d2a83c50ab23336a955b68c632b641b758589",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "clear",
+          "code-review",
+          "codebase-design",
+          "compact",
+          "diagnosing-bugs",
+          "domain-modeling",
+          "grill-me",
+          "grill-with-docs",
+          "grilling",
+          "handoff",
+          "implement",
+          "improve-codebase-architecture",
+          "prototype",
+          "research",
+          "resolving-merge-conflicts",
+          "setup-matt-pocock-skills",
+          "tdd",
+          "teach",
+          "to-questionnaire",
+          "to-spec",
+          "to-tickets",
+          "triage",
+          "wait-what",
+          "wayfinder",
+          "wizard",
+          "writing-for-agents"
+        ],
+        "delegation": {
+          "subagent": true,
+          "background": true,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": true,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 137,
+          "mode": "0644",
+          "hash": "sha256:bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c"
+        },
+        {
+          "path": "PHASE-BOUNDARIES.md",
+          "bytes": 4249,
+          "mode": "0644",
+          "hash": "sha256:a8aa20158609ef39e2b308b6ba0660c91066838d07a867202e63a7744a88a3ed"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 11417,
+          "mode": "0644",
+          "hash": "sha256:b25d86fb36b1d294eeead5d7db529f86135f9671f2afcd607579a63bb2213769"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 137,
+          "mode": "0644",
+          "hash": "sha256:bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c"
+        },
+        {
+          "path": "PHASE-BOUNDARIES.md",
+          "bytes": 4249,
+          "mode": "0644",
+          "hash": "sha256:a8aa20158609ef39e2b308b6ba0660c91066838d07a867202e63a7744a88a3ed"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 11417,
+          "mode": "0644",
+          "hash": "sha256:b25d86fb36b1d294eeead5d7db529f86135f9671f2afcd607579a63bb2213769"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 1,
+      "name": "diagnosing-bugs",
+      "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+      "invocation": "model",
+      "directoryName": "diagnosing-bugs",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/diagnosing-bugs",
+      "generatedPath": "generated/skills/diagnosing-bugs/SKILL.md",
+      "sidecarPath": "skills/engineering/diagnosing-bugs/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:08d0a03eca55ddb5ecc294c1d202fb75defae82f15e8d8832cce1eeff71ab7b2",
+      "generatedHash": "sha256:08d0a03eca55ddb5ecc294c1d202fb75defae82f15e8d8832cce1eeff71ab7b2",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": true,
+          "tracker": false,
+          "browser": true,
+          "fileWrite": false,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 103,
+          "mode": "0644",
+          "hash": "sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b"
+        },
+        {
+          "path": "scripts/hitl-loop.template.sh",
+          "bytes": 1316,
+          "mode": "0644",
+          "hash": "sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 8529,
+          "mode": "0644",
+          "hash": "sha256:77f3cf31bc99b2f49af943222526531fcc9fc41d047626d3640e875e85af3e84"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 103,
+          "mode": "0644",
+          "hash": "sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b"
+        },
+        {
+          "path": "scripts/hitl-loop.template.sh",
+          "bytes": 1316,
+          "mode": "0644",
+          "hash": "sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 8529,
+          "mode": "0644",
+          "hash": "sha256:77f3cf31bc99b2f49af943222526531fcc9fc41d047626d3640e875e85af3e84"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 2,
+      "name": "grill-with-docs",
+      "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+      "invocation": "user",
+      "directoryName": "grill-with-docs",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/grill-with-docs",
+      "generatedPath": "generated/skills/grill-with-docs/SKILL.md",
+      "sidecarPath": "skills/engineering/grill-with-docs/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:5e6bb507eac61701c8207fd226a4021595105bbbb455cc56ae815177ad5f6ab7",
+      "generatedHash": "sha256:5e6bb507eac61701c8207fd226a4021595105bbbb455cc56ae815177ad5f6ab7",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": true,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 145,
+          "mode": "0644",
+          "hash": "sha256:94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 247,
+          "mode": "0644",
+          "hash": "sha256:7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 145,
+          "mode": "0644",
+          "hash": "sha256:94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 247,
+          "mode": "0644",
+          "hash": "sha256:7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 3,
+      "name": "triage",
+      "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+      "invocation": "user",
+      "directoryName": "triage",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/triage",
+      "generatedPath": "generated/skills/triage/SKILL.md",
+      "sidecarPath": "skills/engineering/triage/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:a13dee0b04c2e9efcdb408aab3dd229099139cb6ce3c9a826c05b49163bd9592",
+      "generatedHash": "sha256:a13dee0b04c2e9efcdb408aab3dd229099139cb6ce3c9a826c05b49163bd9592",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": true,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills",
+          "triage"
+        ],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "AGENT-BRIEF.md",
+          "bytes": 7942,
+          "mode": "0644",
+          "hash": "sha256:7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 135,
+          "mode": "0644",
+          "hash": "sha256:2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c"
+        },
+        {
+          "path": "OUT-OF-SCOPE.md",
+          "bytes": 4667,
+          "mode": "0644",
+          "hash": "sha256:1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 6557,
+          "mode": "0644",
+          "hash": "sha256:623a2ed692bdc77d2090e2a3dea3b627dd722ad3bbaca0be83aada75292c8fc4"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "AGENT-BRIEF.md",
+          "bytes": 7942,
+          "mode": "0644",
+          "hash": "sha256:7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 135,
+          "mode": "0644",
+          "hash": "sha256:2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c"
+        },
+        {
+          "path": "OUT-OF-SCOPE.md",
+          "bytes": 4667,
+          "mode": "0644",
+          "hash": "sha256:1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 6557,
+          "mode": "0644",
+          "hash": "sha256:623a2ed692bdc77d2090e2a3dea3b627dd722ad3bbaca0be83aada75292c8fc4"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 4,
+      "name": "improve-codebase-architecture",
+      "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+      "invocation": "user",
+      "directoryName": "improve-codebase-architecture",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/improve-codebase-architecture",
+      "generatedPath": "generated/skills/improve-codebase-architecture/SKILL.md",
+      "sidecarPath": "skills/engineering/improve-codebase-architecture/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:34f254fd9d85b7477c1d0b122b2967d2b0648a8f7682593b5588d779aba932b3",
+      "generatedHash": "sha256:34f254fd9d85b7477c1d0b122b2967d2b0648a8f7682593b5588d779aba932b3",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "codebase-design",
+          "tmp"
+        ],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": true,
+          "fileWrite": true,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 166,
+          "mode": "0644",
+          "hash": "sha256:c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
+        },
+        {
+          "path": "HTML-REPORT.md",
+          "bytes": 6641,
+          "mode": "0644",
+          "hash": "sha256:581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 5993,
+          "mode": "0644",
+          "hash": "sha256:d1ac25511a936ff4250a48dbcefda363837d6bb9321b3cba73df99fa37270a75"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 166,
+          "mode": "0644",
+          "hash": "sha256:c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
+        },
+        {
+          "path": "HTML-REPORT.md",
+          "bytes": 6641,
+          "mode": "0644",
+          "hash": "sha256:581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 5993,
+          "mode": "0644",
+          "hash": "sha256:d1ac25511a936ff4250a48dbcefda363837d6bb9321b3cba73df99fa37270a75"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 5,
+      "name": "setup-matt-pocock-skills",
+      "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+      "invocation": "user",
+      "directoryName": "setup-matt-pocock-skills",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
+      "generatedPath": "generated/skills/setup-matt-pocock-skills/SKILL.md",
+      "sidecarPath": "skills/engineering/setup-matt-pocock-skills/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:fa67cec32069bec76c012f44d2b88631153bf33fc6a494f77dd2a7f7ec3f5fde",
+      "generatedHash": "sha256:fa67cec32069bec76c012f44d2b88631153bf33fc6a494f77dd2a7f7ec3f5fde",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": true,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 152,
+          "mode": "0644",
+          "hash": "sha256:9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939"
+        },
+        {
+          "path": "domain.md",
+          "bytes": 2033,
+          "mode": "0644",
+          "hash": "sha256:edc6d6131fdffc4b7135704f5262124fc43355c95f61b7399dc5a4db643e28ca"
+        },
+        {
+          "path": "issue-tracker-github.md",
+          "bytes": 3731,
+          "mode": "0644",
+          "hash": "sha256:afd6852a80185217bd28aa5cbe456bef1e85be25be7bd1fba382d5b8ee428325"
+        },
+        {
+          "path": "issue-tracker-gitlab.md",
+          "bytes": 3809,
+          "mode": "0644",
+          "hash": "sha256:ea175f73d193b3f55819c0ed9bbccf6ee0e70ad8f928e3d7607596c53380acd6"
+        },
+        {
+          "path": "issue-tracker-local.md",
+          "bytes": 1810,
+          "mode": "0644",
+          "hash": "sha256:7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 6841,
+          "mode": "0644",
+          "hash": "sha256:2bcd89e97777cdb705914424e39c97d5db524c8eb4eafac8120778a07774f0ec"
+        },
+        {
+          "path": "triage-labels.md",
+          "bytes": 1045,
+          "mode": "0644",
+          "hash": "sha256:4f53c9b40ce2651e3611aa090eaedbd6dbc9b71ef8c5f7e65eac0d8263190d0d"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 152,
+          "mode": "0644",
+          "hash": "sha256:9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939"
+        },
+        {
+          "path": "domain.md",
+          "bytes": 2033,
+          "mode": "0644",
+          "hash": "sha256:edc6d6131fdffc4b7135704f5262124fc43355c95f61b7399dc5a4db643e28ca"
+        },
+        {
+          "path": "issue-tracker-github.md",
+          "bytes": 3731,
+          "mode": "0644",
+          "hash": "sha256:afd6852a80185217bd28aa5cbe456bef1e85be25be7bd1fba382d5b8ee428325"
+        },
+        {
+          "path": "issue-tracker-gitlab.md",
+          "bytes": 3809,
+          "mode": "0644",
+          "hash": "sha256:ea175f73d193b3f55819c0ed9bbccf6ee0e70ad8f928e3d7607596c53380acd6"
+        },
+        {
+          "path": "issue-tracker-local.md",
+          "bytes": 1810,
+          "mode": "0644",
+          "hash": "sha256:7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 6841,
+          "mode": "0644",
+          "hash": "sha256:2bcd89e97777cdb705914424e39c97d5db524c8eb4eafac8120778a07774f0ec"
+        },
+        {
+          "path": "triage-labels.md",
+          "bytes": 1045,
+          "mode": "0644",
+          "hash": "sha256:4f53c9b40ce2651e3611aa090eaedbd6dbc9b71ef8c5f7e65eac0d8263190d0d"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 6,
+      "name": "tdd",
+      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+      "invocation": "model",
+      "directoryName": "tdd",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/tdd",
+      "generatedPath": "generated/skills/tdd/SKILL.md",
+      "sidecarPath": "skills/engineering/tdd/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:5a82f99c615567eaef95b2bd52d8d403d203b96d6792c9b55b1523f43225c93c",
+      "generatedHash": "sha256:5a82f99c615567eaef95b2bd52d8d403d203b96d6792c9b55b1523f43225c93c",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 87,
+          "mode": "0644",
+          "hash": "sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b"
+        },
+        {
+          "path": "mocking.md",
+          "bytes": 1481,
+          "mode": "0644",
+          "hash": "sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 3549,
+          "mode": "0644",
+          "hash": "sha256:cb01f66bebfaa25fa1f88e6b7e769cd9fd9f35b1120b8563749820738814c927"
+        },
+        {
+          "path": "tests.md",
+          "bytes": 2214,
+          "mode": "0644",
+          "hash": "sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 87,
+          "mode": "0644",
+          "hash": "sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b"
+        },
+        {
+          "path": "mocking.md",
+          "bytes": 1481,
+          "mode": "0644",
+          "hash": "sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 3549,
+          "mode": "0644",
+          "hash": "sha256:cb01f66bebfaa25fa1f88e6b7e769cd9fd9f35b1120b8563749820738814c927"
+        },
+        {
+          "path": "tests.md",
+          "bytes": 2214,
+          "mode": "0644",
+          "hash": "sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 7,
+      "name": "to-spec",
+      "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+      "invocation": "user",
+      "directoryName": "to-spec",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/to-spec",
+      "generatedPath": "generated/skills/to-spec/SKILL.md",
+      "sidecarPath": "skills/engineering/to-spec/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:edc6e68dae234e1f4fdf93ddb225e27f94139e1983fb6ce34d2897ed789d44d0",
+      "generatedHash": "sha256:edc6e68dae234e1f4fdf93ddb225e27f94139e1983fb6ce34d2897ed789d44d0",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills"
+        ],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 135,
+          "mode": "0644",
+          "hash": "sha256:1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 3043,
+          "mode": "0644",
+          "hash": "sha256:43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 135,
+          "mode": "0644",
+          "hash": "sha256:1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 3043,
+          "mode": "0644",
+          "hash": "sha256:43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 8,
+      "name": "to-tickets",
+      "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+      "invocation": "user",
+      "directoryName": "to-tickets",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/to-tickets",
+      "generatedPath": "generated/skills/to-tickets/SKILL.md",
+      "sidecarPath": "skills/engineering/to-tickets/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:3c832ef4abb6d3b5ca386f2f76248ea3d6505b0fe938cf68c6de98fb8e4a54ff",
+      "generatedHash": "sha256:3c832ef4abb6d3b5ca386f2f76248ea3d6505b0fe938cf68c6de98fb8e4a54ff",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills"
+        ],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": true,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 146,
+          "mode": "0644",
+          "hash": "sha256:21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 5671,
+          "mode": "0644",
+          "hash": "sha256:5c9fba69845c2519b9b35b9af42ae5142c21f8ca15ac2123dc2722002c8058ae"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 146,
+          "mode": "0644",
+          "hash": "sha256:21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 5671,
+          "mode": "0644",
+          "hash": "sha256:5c9fba69845c2519b9b35b9af42ae5142c21f8ca15ac2123dc2722002c8058ae"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 9,
+      "name": "wayfinder",
+      "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+      "invocation": "user",
+      "directoryName": "wayfinder",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/wayfinder",
+      "generatedPath": "generated/skills/wayfinder/SKILL.md",
+      "sidecarPath": "skills/engineering/wayfinder/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:64b55bafd3f6147c3316d37ed9532f6f467805c5c97d0af658d85979211f3033",
+      "generatedHash": "sha256:64b55bafd3f6147c3316d37ed9532f6f467805c5c97d0af658d85979211f3033",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": true,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills"
+        ],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": true,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 144,
+          "mode": "0644",
+          "hash": "sha256:88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 11908,
+          "mode": "0644",
+          "hash": "sha256:fee6e1d0c50f0e736b4ef8a599060c959afae904c9a97d82c97f049fcc3aa0f1"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 144,
+          "mode": "0644",
+          "hash": "sha256:88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 11908,
+          "mode": "0644",
+          "hash": "sha256:fee6e1d0c50f0e736b4ef8a599060c959afae904c9a97d82c97f049fcc3aa0f1"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 10,
+      "name": "implement",
+      "description": "Implement a piece of work based on a spec or set of tickets.",
+      "invocation": "user",
+      "directoryName": "implement",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/implement",
+      "generatedPath": "generated/skills/implement/SKILL.md",
+      "sidecarPath": "skills/engineering/implement/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:5ae0458d055b9c814b1d0de25ca659ebfc9e2ce7ee15b6d616509f7107056524",
+      "generatedHash": "sha256:5ae0458d055b9c814b1d0de25ca659ebfc9e2ce7ee15b6d616509f7107056524",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 139,
+          "mode": "0644",
+          "hash": "sha256:8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 433,
+          "mode": "0644",
+          "hash": "sha256:6d3fd9e83b8f36e5213854779db49b256a457a7ebb4a503e53fa7dcff696adc3"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 139,
+          "mode": "0644",
+          "hash": "sha256:8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 433,
+          "mode": "0644",
+          "hash": "sha256:6d3fd9e83b8f36e5213854779db49b256a457a7ebb4a503e53fa7dcff696adc3"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 11,
+      "name": "prototype",
+      "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+      "invocation": "model",
+      "directoryName": "prototype",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/prototype",
+      "generatedPath": "generated/skills/prototype/SKILL.md",
+      "sidecarPath": "skills/engineering/prototype/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:026691a8559d413d503d0e70f9ae6c259aff728be3b6737ee8768d01747ec87d",
+      "generatedHash": "sha256:026691a8559d413d503d0e70f9ae6c259aff728be3b6737ee8768d01747ec87d",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 100,
+          "mode": "0644",
+          "hash": "sha256:5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc"
+        },
+        {
+          "path": "LOGIC.md",
+          "bytes": 6036,
+          "mode": "0644",
+          "hash": "sha256:f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 2931,
+          "mode": "0644",
+          "hash": "sha256:714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3"
+        },
+        {
+          "path": "UI.md",
+          "bytes": 6913,
+          "mode": "0644",
+          "hash": "sha256:723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 100,
+          "mode": "0644",
+          "hash": "sha256:5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc"
+        },
+        {
+          "path": "LOGIC.md",
+          "bytes": 6036,
+          "mode": "0644",
+          "hash": "sha256:f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 2931,
+          "mode": "0644",
+          "hash": "sha256:714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3"
+        },
+        {
+          "path": "UI.md",
+          "bytes": 6913,
+          "mode": "0644",
+          "hash": "sha256:723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 12,
+      "name": "research",
+      "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+      "invocation": "model",
+      "directoryName": "research",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/research",
+      "generatedPath": "generated/skills/research/SKILL.md",
+      "sidecarPath": "skills/engineering/research/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:51758dd50cd5113659791c3a379bbe4360f9b6aab5d6616cdac03fd56584a57f",
+      "generatedHash": "sha256:51758dd50cd5113659791c3a379bbe4360f9b6aab5d6616cdac03fd56584a57f",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": true,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": true,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 94,
+          "mode": "0644",
+          "hash": "sha256:9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 794,
+          "mode": "0644",
+          "hash": "sha256:985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 94,
+          "mode": "0644",
+          "hash": "sha256:9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 794,
+          "mode": "0644",
+          "hash": "sha256:985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 13,
+      "name": "domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a CONTEXT.md, or recording or editing an ADR.",
+      "invocation": "model",
+      "directoryName": "domain-modeling",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/domain-modeling",
+      "generatedPath": "generated/skills/domain-modeling/SKILL.md",
+      "sidecarPath": "skills/engineering/domain-modeling/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:15f7c469d6899d777665c62a27824240762e9cfe41409b96e0d9b9e9621e01e1",
+      "generatedHash": "sha256:15f7c469d6899d777665c62a27824240762e9cfe41409b96e0d9b9e9621e01e1",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "ADR-FORMAT.md",
+          "bytes": 2733,
+          "mode": "0644",
+          "hash": "sha256:944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 101,
+          "mode": "0644",
+          "hash": "sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+        },
+        {
+          "path": "CONTEXT-FORMAT.md",
+          "bytes": 2290,
+          "mode": "0644",
+          "hash": "sha256:17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 3331,
+          "mode": "0644",
+          "hash": "sha256:327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "ADR-FORMAT.md",
+          "bytes": 2733,
+          "mode": "0644",
+          "hash": "sha256:944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 101,
+          "mode": "0644",
+          "hash": "sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+        },
+        {
+          "path": "CONTEXT-FORMAT.md",
+          "bytes": 2290,
+          "mode": "0644",
+          "hash": "sha256:17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 3331,
+          "mode": "0644",
+          "hash": "sha256:327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 14,
+      "name": "codebase-design",
+      "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+      "invocation": "model",
+      "directoryName": "codebase-design",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/codebase-design",
+      "generatedPath": "generated/skills/codebase-design/SKILL.md",
+      "sidecarPath": "skills/engineering/codebase-design/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:1e76ac30d28593e4cc66a971382dc71a6ddf239377be4d187e61f436cdce831b",
+      "generatedHash": "sha256:1e76ac30d28593e4cc66a971382dc71a6ddf239377be4d187e61f436cdce831b",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 102,
+          "mode": "0644",
+          "hash": "sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
+        },
+        {
+          "path": "DEEPENING.md",
+          "bytes": 2553,
+          "mode": "0644",
+          "hash": "sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1"
+        },
+        {
+          "path": "DESIGN-IT-TWICE.md",
+          "bytes": 2664,
+          "mode": "0644",
+          "hash": "sha256:8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 6446,
+          "mode": "0644",
+          "hash": "sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 102,
+          "mode": "0644",
+          "hash": "sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
+        },
+        {
+          "path": "DEEPENING.md",
+          "bytes": 2553,
+          "mode": "0644",
+          "hash": "sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1"
+        },
+        {
+          "path": "DESIGN-IT-TWICE.md",
+          "bytes": 2664,
+          "mode": "0644",
+          "hash": "sha256:8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 6446,
+          "mode": "0644",
+          "hash": "sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 15,
+      "name": "code-review",
+      "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
+      "invocation": "model",
+      "directoryName": "code-review",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/code-review",
+      "generatedPath": "generated/skills/code-review/SKILL.md",
+      "sidecarPath": "skills/engineering/code-review/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:8f338c94ac1133da1e36cd41bc29409575d922b1b69938252dd2e3ca5aa4d091",
+      "generatedHash": "sha256:8f338c94ac1133da1e36cd41bc29409575d922b1b69938252dd2e3ca5aa4d091",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [
+          "setup-matt-pocock-skills"
+        ],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": true,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 100,
+          "mode": "0644",
+          "hash": "sha256:8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 6589,
+          "mode": "0644",
+          "hash": "sha256:47f4e52c21694def9c7c11cbfbf891ca35eac7a93e395797515be3c8a409ae50"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 100,
+          "mode": "0644",
+          "hash": "sha256:8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 6589,
+          "mode": "0644",
+          "hash": "sha256:47f4e52c21694def9c7c11cbfbf891ca35eac7a93e395797515be3c8a409ae50"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 16,
+      "name": "resolving-merge-conflicts",
+      "description": "Use when you need to resolve an in-progress git merge/rebase conflict.",
+      "invocation": "model",
+      "directoryName": "resolving-merge-conflicts",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/resolving-merge-conflicts",
+      "generatedPath": "generated/skills/resolving-merge-conflicts/SKILL.md",
+      "sidecarPath": "skills/engineering/resolving-merge-conflicts/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:f451ff3518e0072265180e32c9a721e83afafe542a2178ecc12f73b2563dbefc",
+      "generatedHash": "sha256:f451ff3518e0072265180e32c9a721e83afafe542a2178ecc12f73b2563dbefc",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 113,
+          "mode": "0644",
+          "hash": "sha256:a1f4f96838f2ed6282eb28abbbf99029cb8fadce552baf53da90a025b8bffddf"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 918,
+          "mode": "0644",
+          "hash": "sha256:9d8114f8ef0b31f535a265fc05c364bd8cf2e2895a830040e06c22acb11f54b0"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 113,
+          "mode": "0644",
+          "hash": "sha256:a1f4f96838f2ed6282eb28abbbf99029cb8fadce552baf53da90a025b8bffddf"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 918,
+          "mode": "0644",
+          "hash": "sha256:9d8114f8ef0b31f535a265fc05c364bd8cf2e2895a830040e06c22acb11f54b0"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 17,
+      "name": "wizard",
+      "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
+      "invocation": "model",
+      "directoryName": "wizard",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/engineering/wizard",
+      "generatedPath": "generated/skills/wizard/SKILL.md",
+      "sidecarPath": "skills/engineering/wizard/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:8a7d9b8a24bb702c321bbc4b7e7dab26cfccfada361732145f4d753db2e23c88",
+      "generatedHash": "sha256:8a7d9b8a24bb702c321bbc4b7e7dab26cfccfada361732145f4d753db2e23c88",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": true,
+          "tracker": true,
+          "browser": true,
+          "fileWrite": false,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 96,
+          "mode": "0644",
+          "hash": "sha256:98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 4123,
+          "mode": "0644",
+          "hash": "sha256:bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1"
+        },
+        {
+          "path": "template.sh",
+          "bytes": 8567,
+          "mode": "0644",
+          "hash": "sha256:33cbe9dfb1d0e9185b60248a52aabed14bc64785a00cac695e302e739dd6c153"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 96,
+          "mode": "0644",
+          "hash": "sha256:98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 4123,
+          "mode": "0644",
+          "hash": "sha256:bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1"
+        },
+        {
+          "path": "template.sh",
+          "bytes": 8567,
+          "mode": "0644",
+          "hash": "sha256:33cbe9dfb1d0e9185b60248a52aabed14bc64785a00cac695e302e739dd6c153"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 18,
+      "name": "grill-me",
+      "description": "A relentless interview to sharpen a plan or design.",
+      "invocation": "user",
+      "directoryName": "grill-me",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/productivity/grill-me",
+      "generatedPath": "generated/skills/grill-me/SKILL.md",
+      "sidecarPath": "skills/productivity/grill-me/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:24a3f629b76542b1c33e8e5cedbe5a548d58e2c3cb5e1b613f5a939b87b17fb4",
+      "generatedHash": "sha256:24a3f629b76542b1c33e8e5cedbe5a548d58e2c3cb5e1b613f5a939b87b17fb4",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 137,
+          "mode": "0644",
+          "hash": "sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 157,
+          "mode": "0644",
+          "hash": "sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 137,
+          "mode": "0644",
+          "hash": "sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 157,
+          "mode": "0644",
+          "hash": "sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 19,
+      "name": "grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "invocation": "model",
+      "directoryName": "grilling",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/productivity/grilling",
+      "generatedPath": "generated/skills/grilling/SKILL.md",
+      "sidecarPath": "skills/productivity/grilling/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:11b28d3ece18233c9cc93d4b1a5fb833d6037cfc4689f8aae4d2ae021df3a387",
+      "generatedHash": "sha256:11b28d3ece18233c9cc93d4b1a5fb833d6037cfc4689f8aae4d2ae021df3a387",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 113,
+          "mode": "0644",
+          "hash": "sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 1857,
+          "mode": "0644",
+          "hash": "sha256:d2498125dd20a0d3a27f03e0ebcc8e681cf42be468e2d3e3c9e8f5dadcae8d47"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 113,
+          "mode": "0644",
+          "hash": "sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 1857,
+          "mode": "0644",
+          "hash": "sha256:d2498125dd20a0d3a27f03e0ebcc8e681cf42be468e2d3e3c9e8f5dadcae8d47"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 20,
+      "name": "handoff",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+      "invocation": "user",
+      "argumentHint": "What will the next session be used for?",
+      "directoryName": "handoff",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/productivity/handoff",
+      "generatedPath": "generated/skills/handoff/SKILL.md",
+      "sidecarPath": "skills/productivity/handoff/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:13b1b7d035d9ec909f5577b6cfd9a7cdf143d623b3d7f77c37bf5d5cc7fb1273",
+      "generatedHash": "sha256:13b1b7d035d9ec909f5577b6cfd9a7cdf143d623b3d7f77c37bf5d5cc7fb1273",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": true,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": true,
+          "network": true
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 141,
+          "mode": "0644",
+          "hash": "sha256:5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 894,
+          "mode": "0644",
+          "hash": "sha256:7c62de979fdc7ac32fb5ddb2146156c917f80ee070d30fadc9d40343c4b6ed25"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 141,
+          "mode": "0644",
+          "hash": "sha256:5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 894,
+          "mode": "0644",
+          "hash": "sha256:7c62de979fdc7ac32fb5ddb2146156c917f80ee070d30fadc9d40343c4b6ed25"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 21,
+      "name": "teach",
+      "description": "Teach the user a new skill or concept, within this workspace.",
+      "invocation": "user",
+      "argumentHint": "What would you like to learn about?",
+      "directoryName": "teach",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/productivity/teach",
+      "generatedPath": "generated/skills/teach/SKILL.md",
+      "sidecarPath": "skills/productivity/teach/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:86d70418372d245ef3d38b959df4c7e627ddf71c404d2b01998285260fc5604c",
+      "generatedHash": "sha256:86d70418372d245ef3d38b959df4c7e627ddf71c404d2b01998285260fc5604c",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": true,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 139,
+          "mode": "0644",
+          "hash": "sha256:5856f3ae8aec742f1499c640aecdd5f1d6af5fa210a7c6ec794de8263a6f733f"
+        },
+        {
+          "path": "GLOSSARY-FORMAT.md",
+          "bytes": 2122,
+          "mode": "0644",
+          "hash": "sha256:9b99859ec28437668130d8f2ce5a342938970f8a1ed4fd38c3eab4f4b5fff210"
+        },
+        {
+          "path": "LEARNING-RECORD-FORMAT.md",
+          "bytes": 2747,
+          "mode": "0644",
+          "hash": "sha256:701fa34b6748aa89e6c960ffb815257f481a7d77fb2900f9028f7edf3fdd6052"
+        },
+        {
+          "path": "MISSION-FORMAT.md",
+          "bytes": 1540,
+          "mode": "0644",
+          "hash": "sha256:8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418"
+        },
+        {
+          "path": "RESOURCES-FORMAT.md",
+          "bytes": 1924,
+          "mode": "0644",
+          "hash": "sha256:e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 9506,
+          "mode": "0644",
+          "hash": "sha256:a32df9dcdfc0c4fdc1c98e1ed3940c5f56b84c1aa90ff60346f32b8b53915b43"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 139,
+          "mode": "0644",
+          "hash": "sha256:5856f3ae8aec742f1499c640aecdd5f1d6af5fa210a7c6ec794de8263a6f733f"
+        },
+        {
+          "path": "GLOSSARY-FORMAT.md",
+          "bytes": 2122,
+          "mode": "0644",
+          "hash": "sha256:9b99859ec28437668130d8f2ce5a342938970f8a1ed4fd38c3eab4f4b5fff210"
+        },
+        {
+          "path": "LEARNING-RECORD-FORMAT.md",
+          "bytes": 2747,
+          "mode": "0644",
+          "hash": "sha256:701fa34b6748aa89e6c960ffb815257f481a7d77fb2900f9028f7edf3fdd6052"
+        },
+        {
+          "path": "MISSION-FORMAT.md",
+          "bytes": 1540,
+          "mode": "0644",
+          "hash": "sha256:8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418"
+        },
+        {
+          "path": "RESOURCES-FORMAT.md",
+          "bytes": 1924,
+          "mode": "0644",
+          "hash": "sha256:e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 9506,
+          "mode": "0644",
+          "hash": "sha256:a32df9dcdfc0c4fdc1c98e1ed3940c5f56b84c1aa90ff60346f32b8b53915b43"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 22,
+      "name": "to-questionnaire",
+      "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+      "invocation": "user",
+      "directoryName": "to-questionnaire",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/productivity/to-questionnaire",
+      "generatedPath": "generated/skills/to-questionnaire/SKILL.md",
+      "sidecarPath": "skills/productivity/to-questionnaire/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:4ac9ab92a405765dc8c0ba9b02629bb1cf5b7fc142ab0018352e44e9e6bdab93",
+      "generatedHash": "sha256:4ac9ab92a405765dc8c0ba9b02629bb1cf5b7fc142ab0018352e44e9e6bdab93",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 166,
+          "mode": "0644",
+          "hash": "sha256:9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 2904,
+          "mode": "0644",
+          "hash": "sha256:b5eb929842ee0e93d867c5e906d183d350f2f2d149eaeaa86967d94d8eda1d3b"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 166,
+          "mode": "0644",
+          "hash": "sha256:9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 2904,
+          "mode": "0644",
+          "hash": "sha256:b5eb929842ee0e93d867c5e906d183d350f2f2d149eaeaa86967d94d8eda1d3b"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 23,
+      "name": "wait-what",
+      "description": "Stop. That last message did not land: re-pitch it.",
+      "invocation": "user",
+      "directoryName": "wait-what",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/productivity/wait-what",
+      "generatedPath": "generated/skills/wait-what/SKILL.md",
+      "sidecarPath": "skills/productivity/wait-what/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": false
+      },
+      "upstreamHash": "sha256:da35597b52cfaaac62244f2e7a4f193b4ac37a7da50a06a09e57c76a9a33f168",
+      "generatedHash": "sha256:da35597b52cfaaac62244f2e7a4f193b4ac37a7da50a06a09e57c76a9a33f168",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": false,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 158,
+          "mode": "0644",
+          "hash": "sha256:b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 394,
+          "mode": "0644",
+          "hash": "sha256:e3f44e3ccbc0e7b62f20ba70b295fc9c9f4aa3f96c77168faee1c71bacbf4215"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 158,
+          "mode": "0644",
+          "hash": "sha256:b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 394,
+          "mode": "0644",
+          "hash": "sha256:e3f44e3ccbc0e7b62f20ba70b295fc9c9f4aa3f96c77168faee1c71bacbf4215"
+        }
+      ]
+    },
+    {
+      "manifestIndex": 24,
+      "name": "writing-for-agents",
+      "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+      "invocation": "model",
+      "directoryName": "writing-for-agents",
+      "directoryNameMatches": true,
+      "upstreamPath": "skills/productivity/writing-for-agents",
+      "generatedPath": "generated/skills/writing-for-agents/SKILL.md",
+      "sidecarPath": "skills/productivity/writing-for-agents/agents/openai.yaml",
+      "sidecarPolicy": {
+        "allowImplicitInvocation": null
+      },
+      "upstreamHash": "sha256:96310f49a2f286d7c7176da3d4fecc5766cad59f4beba2e599752101656e7121",
+      "generatedHash": "sha256:96310f49a2f286d7c7176da3d4fecc5766cad59f4beba2e599752101656e7121",
+      "adapterIds": [],
+      "compatibilitySignals": {
+        "callsSkillTool": false,
+        "callsSkillToolTwice": false,
+        "bareSlashReferences": [],
+        "delegation": {
+          "subagent": true,
+          "background": false,
+          "worktree": false
+        },
+        "sideEffects": {
+          "gitCommit": false,
+          "gitPush": false,
+          "secrets": false,
+          "tracker": false,
+          "browser": false,
+          "fileWrite": false,
+          "network": false
+        }
+      },
+      "upstreamFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 102,
+          "mode": "0644",
+          "hash": "sha256:eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b"
+        },
+        {
+          "path": "SKILL-MECHANICS.md",
+          "bytes": 2629,
+          "mode": "0644",
+          "hash": "sha256:c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 10886,
+          "mode": "0644",
+          "hash": "sha256:551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a"
+        }
+      ],
+      "generatedFiles": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 102,
+          "mode": "0644",
+          "hash": "sha256:eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b"
+        },
+        {
+          "path": "SKILL-MECHANICS.md",
+          "bytes": 2629,
+          "mode": "0644",
+          "hash": "sha256:c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 10886,
+          "mode": "0644",
+          "hash": "sha256:551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a"
+        }
+      ]
+    }
+  ]
+}
